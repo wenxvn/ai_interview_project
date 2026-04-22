@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}AI 模拟面试平台{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+  <nav class="nav">
+    <div class="nav-left">
+      <div class="brand">AI 模拟面试平台</div>
+      <div class="nav-links">
+        <a href="/">首页</a>
+        <a href="/config">开始体验</a>
+        <a href="/history">历史记录</a>
+      </div>
+    </div>
+
+    <div class="nav-right">
+      {% if username %}
+      <div class="user-badge">当前登录用户：{{ username }}</div>
+      {% endif %}
+      <a class="logout-link" href="/logout">退出登录</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    {% block content %}{% endblock %}
+  </main>
+
+  <script src="/static/main.js"></script>
+</body>
+
+</html>

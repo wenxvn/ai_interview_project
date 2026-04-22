@@ -1,0 +1,8276 @@
+{
+  "job_id": "test_development",
+  "job_label": "测试开发",
+  "questions": [
+    {
+      "id": "td_choice_001",
+      "question_type": "choice",
+      "question_category": "Python",
+      "difficulty": "初级",
+      "stem": "在 Python 中，用于定义匿名函数的关键字是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "func"
+        },
+        {
+          "key": "B",
+          "text": "lambda"
+        },
+        {
+          "key": "C",
+          "text": "def"
+        },
+        {
+          "key": "D",
+          "text": "anonymous"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查Python相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Python核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Python场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_002",
+      "question_type": "choice",
+      "question_category": "Linux",
+      "difficulty": "初级",
+      "stem": "Linux 中查看当前工作目录的命令是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "ls"
+        },
+        {
+          "key": "B",
+          "text": "pwd"
+        },
+        {
+          "key": "C",
+          "text": "cd"
+        },
+        {
+          "key": "D",
+          "text": "whoami"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查Linux相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Linux核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Linux场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_003",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "初级",
+      "stem": "MySQL 中用于查询数据的语句是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "GET"
+        },
+        {
+          "key": "B",
+          "text": "SELECT"
+        },
+        {
+          "key": "C",
+          "text": "FETCH"
+        },
+        {
+          "key": "D",
+          "text": "QUERY"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_004",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "HTTP 状态码 404 表示？",
+      "options": [
+        {
+          "key": "A",
+          "text": "服务器错误"
+        },
+        {
+          "key": "B",
+          "text": "未授权"
+        },
+        {
+          "key": "C",
+          "text": "资源不存在"
+        },
+        {
+          "key": "D",
+          "text": "请求成功"
+        }
+      ],
+      "answer": "C",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 C。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_005",
+      "question_type": "choice",
+      "question_category": "Python",
+      "difficulty": "初级",
+      "stem": "下列哪项最适合作为接口自动化测试框架？",
+      "options": [
+        {
+          "key": "A",
+          "text": "pytest + requests"
+        },
+        {
+          "key": "B",
+          "text": "Photoshop"
+        },
+        {
+          "key": "C",
+          "text": "Excel"
+        },
+        {
+          "key": "D",
+          "text": "Visio"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Python相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Python核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Python场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_choice_006",
+      "question_type": "choice",
+      "question_category": "CI/CD",
+      "difficulty": "初级",
+      "stem": "在 Git 中，将本地修改提交到暂存区的命令是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "git push"
+        },
+        {
+          "key": "B",
+          "text": "git add"
+        },
+        {
+          "key": "C",
+          "text": "git pull"
+        },
+        {
+          "key": "D",
+          "text": "git clone"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查CI/CD相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别CI/CD核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合CI/CD场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_007",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "初级",
+      "stem": "测试开发中，Page Object 模式主要用于解决什么问题？",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据库分库"
+        },
+        {
+          "key": "B",
+          "text": "页面元素定位与业务逻辑耦合"
+        },
+        {
+          "key": "C",
+          "text": "提升带宽"
+        },
+        {
+          "key": "D",
+          "text": "加密传输"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_008",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "下列哪项最能体现幂等接口的特点？",
+      "options": [
+        {
+          "key": "A",
+          "text": "多次调用结果一致"
+        },
+        {
+          "key": "B",
+          "text": "只能调用一次"
+        },
+        {
+          "key": "C",
+          "text": "必须返回 500"
+        },
+        {
+          "key": "D",
+          "text": "不能使用 GET"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_009",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "初级",
+      "stem": "SQL 语句中，用于去重的关键字是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "UNIQUE"
+        },
+        {
+          "key": "B",
+          "text": "DISTINCT"
+        },
+        {
+          "key": "C",
+          "text": "ONLY"
+        },
+        {
+          "key": "D",
+          "text": "CLEAR"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_010",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "初级",
+      "stem": "Jenkins 主要用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "UI 设计"
+        },
+        {
+          "key": "B",
+          "text": "持续集成与持续交付"
+        },
+        {
+          "key": "C",
+          "text": "数据库建模"
+        },
+        {
+          "key": "D",
+          "text": "日志压缩"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_011",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "接口测试中，经常使用 JSONPath 的主要目的是什么？",
+      "options": [
+        {
+          "key": "A",
+          "text": "编译代码"
+        },
+        {
+          "key": "B",
+          "text": "解析 JSON 内容"
+        },
+        {
+          "key": "C",
+          "text": "压缩报文"
+        },
+        {
+          "key": "D",
+          "text": "抓取图片"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_012",
+      "question_type": "choice",
+      "question_category": "Linux",
+      "difficulty": "初级",
+      "stem": "在 Linux 中修改文件权限的命令是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "chmod"
+        },
+        {
+          "key": "B",
+          "text": "chown"
+        },
+        {
+          "key": "C",
+          "text": "touch"
+        },
+        {
+          "key": "D",
+          "text": "find"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Linux相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Linux核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Linux场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_013",
+      "question_type": "choice",
+      "question_category": "UI自动化",
+      "difficulty": "初级",
+      "stem": "下列哪种等待方式最适合 Selenium 页面元素异步加载场景？",
+      "options": [
+        {
+          "key": "A",
+          "text": "固定 sleep"
+        },
+        {
+          "key": "B",
+          "text": "显式等待"
+        },
+        {
+          "key": "C",
+          "text": "强制刷新"
+        },
+        {
+          "key": "D",
+          "text": "关闭浏览器"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查UI自动化相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别UI自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合UI自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_014",
+      "question_type": "choice",
+      "question_category": "Python",
+      "difficulty": "初级",
+      "stem": "pytest 中用于参数化测试的装饰器是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "@pytest.loop"
+        },
+        {
+          "key": "B",
+          "text": "@pytest.param"
+        },
+        {
+          "key": "C",
+          "text": "@pytest.mark.parametrize"
+        },
+        {
+          "key": "D",
+          "text": "@pytest.fixture"
+        }
+      ],
+      "answer": "C",
+      "analysis": "本题考查Python相关基础概念，正确答案为 C。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Python核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Python场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_015",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "接口签名校验通常属于哪一类测试关注点？",
+      "options": [
+        {
+          "key": "A",
+          "text": "安全性"
+        },
+        {
+          "key": "B",
+          "text": "可用性"
+        },
+        {
+          "key": "C",
+          "text": "兼容性"
+        },
+        {
+          "key": "D",
+          "text": "易用性"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_016",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "在 TCP/IP 模型中，HTTP 协议属于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "网络层"
+        },
+        {
+          "key": "B",
+          "text": "传输层"
+        },
+        {
+          "key": "C",
+          "text": "应用层"
+        },
+        {
+          "key": "D",
+          "text": "链路层"
+        }
+      ],
+      "answer": "C",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 C。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_017",
+      "question_type": "choice",
+      "question_category": "测试基础",
+      "difficulty": "初级",
+      "stem": "测试用例设计中，边界值分析最适用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "输入范围类场景"
+        },
+        {
+          "key": "B",
+          "text": "界面配色验证"
+        },
+        {
+          "key": "C",
+          "text": "安装部署"
+        },
+        {
+          "key": "D",
+          "text": "监控告警"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查测试基础相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别测试基础核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合测试基础场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_choice_018",
+      "question_type": "choice",
+      "question_category": "Linux",
+      "difficulty": "初级",
+      "stem": "下列哪个命令可查看端口占用情况（Linux）？",
+      "options": [
+        {
+          "key": "A",
+          "text": "netstat -tunlp"
+        },
+        {
+          "key": "B",
+          "text": "mkdir"
+        },
+        {
+          "key": "C",
+          "text": "echo"
+        },
+        {
+          "key": "D",
+          "text": "uname"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Linux相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Linux核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Linux场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_019",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "初级",
+      "stem": "数据库事务的 ACID 特性中，I 代表？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Integrity"
+        },
+        {
+          "key": "B",
+          "text": "Isolation"
+        },
+        {
+          "key": "C",
+          "text": "Index"
+        },
+        {
+          "key": "D",
+          "text": "Input"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_020",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "在 RESTful 风格中，通常用于更新资源的 HTTP 方法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "TRACE"
+        },
+        {
+          "key": "B",
+          "text": "PUT"
+        },
+        {
+          "key": "C",
+          "text": "HEAD"
+        },
+        {
+          "key": "D",
+          "text": "OPTIONS"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_021",
+      "question_type": "choice",
+      "question_category": "Linux",
+      "difficulty": "初级",
+      "stem": "Selenium 中用于切换 iframe 的方法通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "driver.frame()"
+        },
+        {
+          "key": "B",
+          "text": "driver.switch_to.frame()"
+        },
+        {
+          "key": "C",
+          "text": "driver.goto.frame()"
+        },
+        {
+          "key": "D",
+          "text": "driver.find_frame()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查Linux相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Linux核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Linux场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_022",
+      "question_type": "choice",
+      "question_category": "缓存/中间件",
+      "difficulty": "初级",
+      "stem": "下列哪项最适合做移动端自动化测试？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Appium"
+        },
+        {
+          "key": "B",
+          "text": "Nginx"
+        },
+        {
+          "key": "C",
+          "text": "Redis"
+        },
+        {
+          "key": "D",
+          "text": "ELK"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查缓存/中间件相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "缓存/中间件",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别缓存/中间件核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合缓存/中间件场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_023",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "初级",
+      "stem": "性能测试中，TPS 一般表示？",
+      "options": [
+        {
+          "key": "A",
+          "text": "每秒事务数"
+        },
+        {
+          "key": "B",
+          "text": "总页面数"
+        },
+        {
+          "key": "C",
+          "text": "线程池大小"
+        },
+        {
+          "key": "D",
+          "text": "磁盘吞吐上限"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_024",
+      "question_type": "choice",
+      "question_category": "Python",
+      "difficulty": "初级",
+      "stem": "在 Python 中，浅拷贝与深拷贝的主要区别是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "是否复制对象引用层级"
+        },
+        {
+          "key": "B",
+          "text": "是否支持 list"
+        },
+        {
+          "key": "C",
+          "text": "是否支持 dict"
+        },
+        {
+          "key": "D",
+          "text": "是否可打印"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Python相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Python核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Python场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_choice_025",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "下列哪项更适合作为自动化测试用例的断言来源？",
+      "options": [
+        {
+          "key": "A",
+          "text": "经验猜测"
+        },
+        {
+          "key": "B",
+          "text": "明确的需求或接口契约"
+        },
+        {
+          "key": "C",
+          "text": "随机值"
+        },
+        {
+          "key": "D",
+          "text": "开发口头描述且未确认"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_026",
+      "question_type": "choice",
+      "question_category": "Linux",
+      "difficulty": "初级",
+      "stem": "Linux 中用于按关键字过滤文本的命令是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "grep"
+        },
+        {
+          "key": "B",
+          "text": "tar"
+        },
+        {
+          "key": "C",
+          "text": "ps"
+        },
+        {
+          "key": "D",
+          "text": "cat"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Linux相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Linux核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Linux场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_027",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "初级",
+      "stem": "MySQL 中创建索引的主要目的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "增加磁盘占用"
+        },
+        {
+          "key": "B",
+          "text": "提升查询效率"
+        },
+        {
+          "key": "C",
+          "text": "提高写入耗时"
+        },
+        {
+          "key": "D",
+          "text": "删除重复数据"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_028",
+      "question_type": "choice",
+      "question_category": "测试工程化",
+      "difficulty": "初级",
+      "stem": "下列哪项最能体现测试左移？",
+      "options": [
+        {
+          "key": "A",
+          "text": "尽早介入需求评审"
+        },
+        {
+          "key": "B",
+          "text": "只在上线后测试"
+        },
+        {
+          "key": "C",
+          "text": "仅依赖用户反馈"
+        },
+        {
+          "key": "D",
+          "text": "减少自动化"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查测试工程化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别测试工程化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合测试工程化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_029",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "初级",
+      "stem": "在接口自动化中，token 通常通过哪种方式传递？",
+      "options": [
+        {
+          "key": "A",
+          "text": "HTTP Header"
+        },
+        {
+          "key": "B",
+          "text": "显示器"
+        },
+        {
+          "key": "C",
+          "text": "文件名"
+        },
+        {
+          "key": "D",
+          "text": "数据库表名"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_030",
+      "question_type": "choice",
+      "question_category": "测试基础",
+      "difficulty": "初级",
+      "stem": "下面哪个命令可拉取远程仓库代码？",
+      "options": [
+        {
+          "key": "A",
+          "text": "git commit"
+        },
+        {
+          "key": "B",
+          "text": "git clone"
+        },
+        {
+          "key": "C",
+          "text": "git status"
+        },
+        {
+          "key": "D",
+          "text": "git reset"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查测试基础相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别测试基础核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合测试基础场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_031",
+      "question_type": "choice",
+      "question_category": "缓存/中间件",
+      "difficulty": "初级",
+      "stem": "Redis 常见的数据类型中，用于简单键值存储的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "String"
+        },
+        {
+          "key": "B",
+          "text": "Graph"
+        },
+        {
+          "key": "C",
+          "text": "Table"
+        },
+        {
+          "key": "D",
+          "text": "Thread"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查缓存/中间件相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "缓存/中间件",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别缓存/中间件核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合缓存/中间件场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_032",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "下列哪项不是接口测试常见检查点？",
+      "options": [
+        {
+          "key": "A",
+          "text": "状态码"
+        },
+        {
+          "key": "B",
+          "text": "返回体字段"
+        },
+        {
+          "key": "C",
+          "text": "响应时间"
+        },
+        {
+          "key": "D",
+          "text": "按钮颜色渐变"
+        }
+      ],
+      "answer": "D",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 D。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_033",
+      "question_type": "choice",
+      "question_category": "Python",
+      "difficulty": "初级",
+      "stem": "在 Python 中，装饰器的本质是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "一种数据库索引"
+        },
+        {
+          "key": "B",
+          "text": "对函数进行包装的高阶函数"
+        },
+        {
+          "key": "C",
+          "text": "循环结构"
+        },
+        {
+          "key": "D",
+          "text": "注释语法"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查Python相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Python核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Python场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_034",
+      "question_type": "choice",
+      "question_category": "CI/CD",
+      "difficulty": "初级",
+      "stem": "Docker 镜像与容器的关系，正确的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "镜像是运行实例，容器是模板"
+        },
+        {
+          "key": "B",
+          "text": "镜像是静态模板，容器是运行实例"
+        },
+        {
+          "key": "C",
+          "text": "两者无关"
+        },
+        {
+          "key": "D",
+          "text": "容器不能由镜像创建"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查CI/CD相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别CI/CD核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合CI/CD场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_035",
+      "question_type": "choice",
+      "question_category": "CI/CD",
+      "difficulty": "初级",
+      "stem": "持续集成流水线中，单元测试通常应在哪个阶段执行？",
+      "options": [
+        {
+          "key": "A",
+          "text": "尽可能靠前"
+        },
+        {
+          "key": "B",
+          "text": "只在线上执行"
+        },
+        {
+          "key": "C",
+          "text": "发布完成后"
+        },
+        {
+          "key": "D",
+          "text": "仅回滚时执行"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查CI/CD相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别CI/CD核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合CI/CD场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_036",
+      "question_type": "choice",
+      "question_category": "测试基础",
+      "difficulty": "初级",
+      "stem": "下列哪项最适合描述黑盒测试？",
+      "options": [
+        {
+          "key": "A",
+          "text": "关注内部代码实现"
+        },
+        {
+          "key": "B",
+          "text": "不关注内部实现，只验证输入输出"
+        },
+        {
+          "key": "C",
+          "text": "只做单元测试"
+        },
+        {
+          "key": "D",
+          "text": "只做白名单校验"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查测试基础相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别测试基础核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合测试基础场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_037",
+      "question_type": "choice",
+      "question_category": "Linux",
+      "difficulty": "初级",
+      "stem": "在 Linux 中查看当前进程的命令之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "ps -ef"
+        },
+        {
+          "key": "B",
+          "text": "zip"
+        },
+        {
+          "key": "C",
+          "text": "scp"
+        },
+        {
+          "key": "D",
+          "text": "sort"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Linux相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Linux核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Linux场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_038",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "初级",
+      "stem": "SQL 中，LEFT JOIN 的含义是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "返回右表全部记录"
+        },
+        {
+          "key": "B",
+          "text": "返回左表全部记录及匹配项"
+        },
+        {
+          "key": "C",
+          "text": "仅返回交集"
+        },
+        {
+          "key": "D",
+          "text": "返回去重结果"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_039",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "接口测试中使用 mock 的主要目的之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "隔离外部依赖"
+        },
+        {
+          "key": "B",
+          "text": "增加网络抖动"
+        },
+        {
+          "key": "C",
+          "text": "删除日志"
+        },
+        {
+          "key": "D",
+          "text": "替代断言"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_040",
+      "question_type": "choice",
+      "question_category": "UI自动化",
+      "difficulty": "初级",
+      "stem": "下列哪项最能帮助定位偶发性失败用例？",
+      "options": [
+        {
+          "key": "A",
+          "text": "增加日志和截图"
+        },
+        {
+          "key": "B",
+          "text": "删除断言"
+        },
+        {
+          "key": "C",
+          "text": "减少重试记录"
+        },
+        {
+          "key": "D",
+          "text": "关闭监控"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查UI自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别UI自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合UI自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_041",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "在 HTTP 中，常用于创建资源的方法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "POST"
+        },
+        {
+          "key": "B",
+          "text": "DELETE"
+        },
+        {
+          "key": "C",
+          "text": "HEAD"
+        },
+        {
+          "key": "D",
+          "text": "CONNECT"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_042",
+      "question_type": "choice",
+      "question_category": "Python",
+      "difficulty": "初级",
+      "stem": "pytest fixture 的主要作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "管理测试前后置资源"
+        },
+        {
+          "key": "B",
+          "text": "编译 Python"
+        },
+        {
+          "key": "C",
+          "text": "创建索引"
+        },
+        {
+          "key": "D",
+          "text": "启动浏览器驱动安装包"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Python相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Python核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Python场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_043",
+      "question_type": "choice",
+      "question_category": "Linux",
+      "difficulty": "初级",
+      "stem": "Linux 中递归查找文件常用的命令是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "find"
+        },
+        {
+          "key": "B",
+          "text": "mv"
+        },
+        {
+          "key": "C",
+          "text": "du"
+        },
+        {
+          "key": "D",
+          "text": "df"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Linux相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Linux核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Linux场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_044",
+      "question_type": "choice",
+      "question_category": "UI自动化",
+      "difficulty": "初级",
+      "stem": "自动化测试脚本稳定性提升中，不推荐的做法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "增加显式等待"
+        },
+        {
+          "key": "B",
+          "text": "使用稳定定位策略"
+        },
+        {
+          "key": "C",
+          "text": "大量使用固定 sleep"
+        },
+        {
+          "key": "D",
+          "text": "做好测试数据隔离"
+        }
+      ],
+      "answer": "C",
+      "analysis": "本题考查UI自动化相关基础概念，正确答案为 C。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别UI自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合UI自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_045",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "初级",
+      "stem": "数据库主键的主要作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "唯一标识一条记录"
+        },
+        {
+          "key": "B",
+          "text": "提升页面样式"
+        },
+        {
+          "key": "C",
+          "text": "生成日志"
+        },
+        {
+          "key": "D",
+          "text": "控制网速"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_046",
+      "question_type": "choice",
+      "question_category": "性能测试",
+      "difficulty": "初级",
+      "stem": "下列哪项更适合作为性能测试指标？",
+      "options": [
+        {
+          "key": "A",
+          "text": "响应时间 P95"
+        },
+        {
+          "key": "B",
+          "text": "字体大小"
+        },
+        {
+          "key": "C",
+          "text": "图片透明度"
+        },
+        {
+          "key": "D",
+          "text": "按钮圆角"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查性能测试相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "性能测试",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别性能测试核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合性能测试场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_047",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "在接口自动化框架设计中，分层封装的主要收益是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "降低维护成本"
+        },
+        {
+          "key": "B",
+          "text": "增加耦合"
+        },
+        {
+          "key": "C",
+          "text": "减少复用"
+        },
+        {
+          "key": "D",
+          "text": "隐藏缺陷"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_choice_048",
+      "question_type": "choice",
+      "question_category": "UI自动化",
+      "difficulty": "初级",
+      "stem": "Selenium 中获取页面标题的方法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "driver.header"
+        },
+        {
+          "key": "B",
+          "text": "driver.title"
+        },
+        {
+          "key": "C",
+          "text": "driver.page_name"
+        },
+        {
+          "key": "D",
+          "text": "driver.get_title()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查UI自动化相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别UI自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合UI自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_049",
+      "question_type": "choice",
+      "question_category": "Python",
+      "difficulty": "初级",
+      "stem": "Python 中，读取文本文件最常见的函数是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "open"
+        },
+        {
+          "key": "B",
+          "text": "readfile"
+        },
+        {
+          "key": "C",
+          "text": "load"
+        },
+        {
+          "key": "D",
+          "text": "scan"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Python相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Python核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Python场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_050",
+      "question_type": "choice",
+      "question_category": "测试工程化",
+      "difficulty": "初级",
+      "stem": "在测试平台中，数据驱动的核心思想是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "测试逻辑与测试数据分离"
+        },
+        {
+          "key": "B",
+          "text": "所有测试都手工执行"
+        },
+        {
+          "key": "C",
+          "text": "只支持 UI 测试"
+        },
+        {
+          "key": "D",
+          "text": "不用断言"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查测试工程化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别测试工程化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合测试工程化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_051",
+      "question_type": "choice",
+      "question_category": "性能测试",
+      "difficulty": "中级",
+      "stem": "以下哪项属于常见的冒烟测试目标？",
+      "options": [
+        {
+          "key": "A",
+          "text": "验证核心流程是否可用"
+        },
+        {
+          "key": "B",
+          "text": "覆盖所有边界条件"
+        },
+        {
+          "key": "C",
+          "text": "替代性能测试"
+        },
+        {
+          "key": "D",
+          "text": "替代安全测试"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查性能测试相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "性能测试",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别性能测试核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合性能测试场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_052",
+      "question_type": "choice",
+      "question_category": "CI/CD",
+      "difficulty": "中级",
+      "stem": "Git 中查看提交历史的命令是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "git log"
+        },
+        {
+          "key": "B",
+          "text": "git diff --cached"
+        },
+        {
+          "key": "C",
+          "text": "git init"
+        },
+        {
+          "key": "D",
+          "text": "git merge"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查CI/CD相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别CI/CD核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合CI/CD场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_053",
+      "question_type": "choice",
+      "question_category": "Linux",
+      "difficulty": "中级",
+      "stem": "Linux 管道符 | 的作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "将前一个命令输出作为后一个命令输入"
+        },
+        {
+          "key": "B",
+          "text": "后台运行命令"
+        },
+        {
+          "key": "C",
+          "text": "删除文件"
+        },
+        {
+          "key": "D",
+          "text": "查看权限"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Linux相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Linux核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Linux场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_054",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "MySQL 中用于统计行数的函数通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "SUM()"
+        },
+        {
+          "key": "B",
+          "text": "COUNT()"
+        },
+        {
+          "key": "C",
+          "text": "ROW()"
+        },
+        {
+          "key": "D",
+          "text": "NUM()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_055",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "在接口测试中，契约测试主要关注？",
+      "options": [
+        {
+          "key": "A",
+          "text": "接口输入输出约定是否一致"
+        },
+        {
+          "key": "B",
+          "text": "页面布局是否美观"
+        },
+        {
+          "key": "C",
+          "text": "网卡速率"
+        },
+        {
+          "key": "D",
+          "text": "磁盘清理"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_056",
+      "question_type": "choice",
+      "question_category": "性能测试",
+      "difficulty": "中级",
+      "stem": "下列哪项属于非功能测试？",
+      "options": [
+        {
+          "key": "A",
+          "text": "性能测试"
+        },
+        {
+          "key": "B",
+          "text": "业务规则校验"
+        },
+        {
+          "key": "C",
+          "text": "字段必填校验"
+        },
+        {
+          "key": "D",
+          "text": "按钮跳转校验"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查性能测试相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "性能测试",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别性能测试核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合性能测试场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_057",
+      "question_type": "choice",
+      "question_category": "CI/CD",
+      "difficulty": "中级",
+      "stem": "CI/CD 中，CD 一般指？",
+      "options": [
+        {
+          "key": "A",
+          "text": "代码下载"
+        },
+        {
+          "key": "B",
+          "text": "持续交付/部署"
+        },
+        {
+          "key": "C",
+          "text": "配置删除"
+        },
+        {
+          "key": "D",
+          "text": "冲突检测"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查CI/CD相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别CI/CD核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合CI/CD场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_058",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "HTTP 请求头中，常用于传递内容类型的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Content-Type"
+        },
+        {
+          "key": "B",
+          "text": "Cache-Length"
+        },
+        {
+          "key": "C",
+          "text": "Accept-Time"
+        },
+        {
+          "key": "D",
+          "text": "Route-Key"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_059",
+      "question_type": "choice",
+      "question_category": "Python",
+      "difficulty": "中级",
+      "stem": "在 Python 中捕获异常使用的关键字是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "catch"
+        },
+        {
+          "key": "B",
+          "text": "except"
+        },
+        {
+          "key": "C",
+          "text": "error"
+        },
+        {
+          "key": "D",
+          "text": "final"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查Python相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Python核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Python场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_060",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "下列哪项有助于减少自动化测试中的脏数据问题？",
+      "options": [
+        {
+          "key": "A",
+          "text": "测试数据前置与清理机制"
+        },
+        {
+          "key": "B",
+          "text": "随机修改线上数据"
+        },
+        {
+          "key": "C",
+          "text": "关闭数据库连接池"
+        },
+        {
+          "key": "D",
+          "text": "删除所有历史日志"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_061",
+      "question_type": "choice",
+      "question_category": "缓存/中间件",
+      "difficulty": "中级",
+      "stem": "Redis 常用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "缓存与高频读写场景"
+        },
+        {
+          "key": "B",
+          "text": "编译 Java 代码"
+        },
+        {
+          "key": "C",
+          "text": "替代浏览器"
+        },
+        {
+          "key": "D",
+          "text": "绘制原型图"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查缓存/中间件相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "缓存/中间件",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别缓存/中间件核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合缓存/中间件场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_062",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "接口响应时间突然升高，首先应关注？",
+      "options": [
+        {
+          "key": "A",
+          "text": "服务端日志与依赖链路"
+        },
+        {
+          "key": "B",
+          "text": "显示器亮度"
+        },
+        {
+          "key": "C",
+          "text": "办公座椅高度"
+        },
+        {
+          "key": "D",
+          "text": "图片分辨率"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_063",
+      "question_type": "choice",
+      "question_category": "测试工程化",
+      "difficulty": "中级",
+      "stem": "测试开发建设公共库时，最重要的设计原则之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "高内聚低耦合"
+        },
+        {
+          "key": "B",
+          "text": "单文件塞入全部逻辑"
+        },
+        {
+          "key": "C",
+          "text": "尽量复制代码"
+        },
+        {
+          "key": "D",
+          "text": "去掉文档"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查测试工程化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别测试工程化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合测试工程化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_choice_064",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "下列哪项最适合用于接口重放与调试？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Postman"
+        },
+        {
+          "key": "B",
+          "text": "Photoshop"
+        },
+        {
+          "key": "C",
+          "text": "Axure"
+        },
+        {
+          "key": "D",
+          "text": "Xmind"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_065",
+      "question_type": "choice",
+      "question_category": "Python",
+      "difficulty": "中级",
+      "stem": "Python 中列表推导式的主要优势是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "表达简洁"
+        },
+        {
+          "key": "B",
+          "text": "必须更快但无例外"
+        },
+        {
+          "key": "C",
+          "text": "只能处理整数"
+        },
+        {
+          "key": "D",
+          "text": "不能嵌套"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Python相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Python核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Python场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_066",
+      "question_type": "choice",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "下列哪项不属于常见日志等级？",
+      "options": [
+        {
+          "key": "A",
+          "text": "INFO"
+        },
+        {
+          "key": "B",
+          "text": "DEBUG"
+        },
+        {
+          "key": "C",
+          "text": "TRACE"
+        },
+        {
+          "key": "D",
+          "text": "VECTOR"
+        }
+      ],
+      "answer": "D",
+      "analysis": "本题考查测试基础相关基础概念，正确答案为 D。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别测试基础核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合测试基础场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_067",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "JMeter 主要用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "性能与压力测试"
+        },
+        {
+          "key": "B",
+          "text": "移动端打包"
+        },
+        {
+          "key": "C",
+          "text": "代码格式化"
+        },
+        {
+          "key": "D",
+          "text": "数据库建表"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_068",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "MySQL 中回滚事务使用的关键字是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "UNDO"
+        },
+        {
+          "key": "B",
+          "text": "ROLLBACK"
+        },
+        {
+          "key": "C",
+          "text": "CANCEL"
+        },
+        {
+          "key": "D",
+          "text": "REVOKE"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_069",
+      "question_type": "choice",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "当自动化用例依赖外部服务不稳定时，优先考虑？",
+      "options": [
+        {
+          "key": "A",
+          "text": "引入 mock/stub"
+        },
+        {
+          "key": "B",
+          "text": "增加无限重试"
+        },
+        {
+          "key": "C",
+          "text": "取消断言"
+        },
+        {
+          "key": "D",
+          "text": "改为手工且不记录"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查测试基础相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别测试基础核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合测试基础场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_070",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "接口测试中，对时间戳字段最合理的校验方式是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只校验字段存在和格式/范围"
+        },
+        {
+          "key": "B",
+          "text": "要求每次固定相同"
+        },
+        {
+          "key": "C",
+          "text": "一律为空"
+        },
+        {
+          "key": "D",
+          "text": "必须为字符串 abc"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_071",
+      "question_type": "choice",
+      "question_category": "Linux",
+      "difficulty": "中级",
+      "stem": "在 Linux 中查看文件前 10 行内容的命令通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "tail -10"
+        },
+        {
+          "key": "B",
+          "text": "head -10"
+        },
+        {
+          "key": "C",
+          "text": "cat -10"
+        },
+        {
+          "key": "D",
+          "text": "less -10"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查Linux相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Linux核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Linux场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_072",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "Selenium 自动化中，元素定位优先级通常更推荐？",
+      "options": [
+        {
+          "key": "A",
+          "text": "稳定唯一属性"
+        },
+        {
+          "key": "B",
+          "text": "绝对 XPath 长链"
+        },
+        {
+          "key": "C",
+          "text": "随机索引"
+        },
+        {
+          "key": "D",
+          "text": "屏幕坐标"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_073",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "下列哪项最适合用于接口鉴权失败场景校验？",
+      "options": [
+        {
+          "key": "A",
+          "text": "未携带 token 请求"
+        },
+        {
+          "key": "B",
+          "text": "使用正确 token 重试"
+        },
+        {
+          "key": "C",
+          "text": "切换浏览器主题"
+        },
+        {
+          "key": "D",
+          "text": "缩小窗口"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_074",
+      "question_type": "choice",
+      "question_category": "UI自动化",
+      "difficulty": "中级",
+      "stem": "Kafka 在测试平台中常见用途是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "异步消息链路验证"
+        },
+        {
+          "key": "B",
+          "text": "静态页面绘制"
+        },
+        {
+          "key": "C",
+          "text": "图片压缩"
+        },
+        {
+          "key": "D",
+          "text": "替代 DNS"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查UI自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别UI自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合UI自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_075",
+      "question_type": "choice",
+      "question_category": "UI自动化",
+      "difficulty": "中级",
+      "stem": "关于单元测试，正确的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "越靠近代码越容易快速定位问题"
+        },
+        {
+          "key": "B",
+          "text": "只能由测试人员编写"
+        },
+        {
+          "key": "C",
+          "text": "必须访问真实外部系统"
+        },
+        {
+          "key": "D",
+          "text": "不适合纳入 CI"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查UI自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别UI自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合UI自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_076",
+      "question_type": "choice",
+      "question_category": "测试工程化",
+      "difficulty": "中级",
+      "stem": "下列哪项不是 flaky case 常见原因？",
+      "options": [
+        {
+          "key": "A",
+          "text": "共享数据污染"
+        },
+        {
+          "key": "B",
+          "text": "时间依赖"
+        },
+        {
+          "key": "C",
+          "text": "异步未处理"
+        },
+        {
+          "key": "D",
+          "text": "断言依据清晰且稳定"
+        }
+      ],
+      "answer": "D",
+      "analysis": "本题考查测试工程化相关基础概念，正确答案为 D。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别测试工程化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合测试工程化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_077",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "HTTP 中用于删除资源的方法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "REMOVE"
+        },
+        {
+          "key": "B",
+          "text": "DELETE"
+        },
+        {
+          "key": "C",
+          "text": "DROP"
+        },
+        {
+          "key": "D",
+          "text": "ERASE"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_078",
+      "question_type": "choice",
+      "question_category": "Python",
+      "difficulty": "中级",
+      "stem": "在 Python 中，with open(...) as f 的主要好处是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "自动管理资源关闭"
+        },
+        {
+          "key": "B",
+          "text": "提升网络速度"
+        },
+        {
+          "key": "C",
+          "text": "防止语法错误"
+        },
+        {
+          "key": "D",
+          "text": "自动生成测试数据"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Python相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Python核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Python场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_079",
+      "question_type": "choice",
+      "question_category": "UI自动化",
+      "difficulty": "中级",
+      "stem": "测试报告中最重要的价值之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "让风险状态可见"
+        },
+        {
+          "key": "B",
+          "text": "堆砌截图数量"
+        },
+        {
+          "key": "C",
+          "text": "隐藏失败信息"
+        },
+        {
+          "key": "D",
+          "text": "替代根因分析"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查UI自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别UI自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合UI自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_choice_080",
+      "question_type": "choice",
+      "question_category": "Linux",
+      "difficulty": "中级",
+      "stem": "Linux 中用于解压 .tar.gz 文件的命令常见为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "tar -xzf"
+        },
+        {
+          "key": "B",
+          "text": "gzip -r"
+        },
+        {
+          "key": "C",
+          "text": "untar"
+        },
+        {
+          "key": "D",
+          "text": "unzip -gz"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Linux相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Linux核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Linux场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_081",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "数据库索引并非总是越多越好，主要因为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "会影响写入性能并增加维护成本"
+        },
+        {
+          "key": "B",
+          "text": "会导致无法查询"
+        },
+        {
+          "key": "C",
+          "text": "会清空表"
+        },
+        {
+          "key": "D",
+          "text": "会关闭事务"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_082",
+      "question_type": "choice",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "自动化回归套件分层执行时，优先高频执行的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "高价值高稳定核心用例"
+        },
+        {
+          "key": "B",
+          "text": "低价值脆弱用例"
+        },
+        {
+          "key": "C",
+          "text": "所有用例一起串行"
+        },
+        {
+          "key": "D",
+          "text": "仅失败用例且不修复"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查测试基础相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别测试基础核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合测试基础场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_083",
+      "question_type": "choice",
+      "question_category": "Python",
+      "difficulty": "中级",
+      "stem": "在 pytest 中，-k 参数常用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "按关键字筛选用例"
+        },
+        {
+          "key": "B",
+          "text": "生成覆盖率报告"
+        },
+        {
+          "key": "C",
+          "text": "安装插件"
+        },
+        {
+          "key": "D",
+          "text": "清理缓存目录"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Python相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Python核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Python场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_084",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "服务治理中，熔断降级机制主要是为了？",
+      "options": [
+        {
+          "key": "A",
+          "text": "防止故障扩散"
+        },
+        {
+          "key": "B",
+          "text": "增加数据库字段"
+        },
+        {
+          "key": "C",
+          "text": "优化 CSS"
+        },
+        {
+          "key": "D",
+          "text": "生成测试账号"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_085",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "下列哪项适合作为接口自动化断言的第一层检查？",
+      "options": [
+        {
+          "key": "A",
+          "text": "HTTP 状态码"
+        },
+        {
+          "key": "B",
+          "text": "页面截图"
+        },
+        {
+          "key": "C",
+          "text": "浏览器版本"
+        },
+        {
+          "key": "D",
+          "text": "本地时钟颜色"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_086",
+      "question_type": "choice",
+      "question_category": "测试工程化",
+      "difficulty": "中级",
+      "stem": "测试数据工厂模式的主要目的之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "快速构造可复用测试数据"
+        },
+        {
+          "key": "B",
+          "text": "禁止参数化"
+        },
+        {
+          "key": "C",
+          "text": "替代 CI"
+        },
+        {
+          "key": "D",
+          "text": "减少日志"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查测试工程化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别测试工程化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合测试工程化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_087",
+      "question_type": "choice",
+      "question_category": "Linux",
+      "difficulty": "中级",
+      "stem": "在 Linux 中查看磁盘使用情况常用命令是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "df -h"
+        },
+        {
+          "key": "B",
+          "text": "free -m"
+        },
+        {
+          "key": "C",
+          "text": "uptime"
+        },
+        {
+          "key": "D",
+          "text": "top -n"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Linux相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Linux核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Linux场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_088",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "接口返回字段新增时，较稳妥的校验策略通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "关注必要字段与契约兼容性"
+        },
+        {
+          "key": "B",
+          "text": "任何新增字段都判失败"
+        },
+        {
+          "key": "C",
+          "text": "忽略全部返回体"
+        },
+        {
+          "key": "D",
+          "text": "只看响应时间"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_089",
+      "question_type": "choice",
+      "question_category": "Linux",
+      "difficulty": "中级",
+      "stem": "下列哪项更符合测试开发平台化建设目标？",
+      "options": [
+        {
+          "key": "A",
+          "text": "沉淀通用能力提高效率"
+        },
+        {
+          "key": "B",
+          "text": "每个项目重复造轮子"
+        },
+        {
+          "key": "C",
+          "text": "只保留手工流程"
+        },
+        {
+          "key": "D",
+          "text": "去掉权限管理"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Linux相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Linux核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Linux场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_090",
+      "question_type": "choice",
+      "question_category": "UI自动化",
+      "difficulty": "中级",
+      "stem": "Selenium 中执行 JavaScript 的常用方式是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "driver.run_js()"
+        },
+        {
+          "key": "B",
+          "text": "driver.execute_script()"
+        },
+        {
+          "key": "C",
+          "text": "driver.script()"
+        },
+        {
+          "key": "D",
+          "text": "browser.exec()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查UI自动化相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别UI自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合UI自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_091",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "MySQL 中查看执行计划常用的关键字是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "PLAN"
+        },
+        {
+          "key": "B",
+          "text": "EXPLAIN"
+        },
+        {
+          "key": "C",
+          "text": "PROFILE"
+        },
+        {
+          "key": "D",
+          "text": "DESCRIBE ALL"
+        }
+      ],
+      "answer": "B",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 B。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_092",
+      "question_type": "choice",
+      "question_category": "测试工程化",
+      "difficulty": "中级",
+      "stem": "测试环境治理中，最关键的一项是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "环境配置可追踪、可复现"
+        },
+        {
+          "key": "B",
+          "text": "所有人共享一个脏环境"
+        },
+        {
+          "key": "C",
+          "text": "上线后再建环境"
+        },
+        {
+          "key": "D",
+          "text": "忽略版本差异"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查测试工程化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别测试工程化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合测试工程化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_093",
+      "question_type": "choice",
+      "question_category": "Python",
+      "difficulty": "中级",
+      "stem": "在 Python 中生成日志更推荐使用？",
+      "options": [
+        {
+          "key": "A",
+          "text": "logging 模块"
+        },
+        {
+          "key": "B",
+          "text": "大量 print 且无级别"
+        },
+        {
+          "key": "C",
+          "text": "随机写文件"
+        },
+        {
+          "key": "D",
+          "text": "只用异常代替日志"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Python相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Python核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Python场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_094",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "下列哪项最有助于接口自动化框架的扩展性？",
+      "options": [
+        {
+          "key": "A",
+          "text": "插件化与配置化设计"
+        },
+        {
+          "key": "B",
+          "text": "把所有逻辑写死在一个函数"
+        },
+        {
+          "key": "C",
+          "text": "不区分环境"
+        },
+        {
+          "key": "D",
+          "text": "不做封装"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_choice_095",
+      "question_type": "choice",
+      "question_category": "UI自动化",
+      "difficulty": "中级",
+      "stem": "UI 自动化中，为减少维护成本，应优先选择？",
+      "options": [
+        {
+          "key": "A",
+          "text": "关键路径与稳定页面"
+        },
+        {
+          "key": "B",
+          "text": "所有页面全部覆盖"
+        },
+        {
+          "key": "C",
+          "text": "动画效果校验为主"
+        },
+        {
+          "key": "D",
+          "text": "像素级全量比对"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查UI自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别UI自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合UI自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_096",
+      "question_type": "choice",
+      "question_category": "UI自动化",
+      "difficulty": "中级",
+      "stem": "关于测试金字塔，通常位于底层且数量最多的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "单元测试"
+        },
+        {
+          "key": "B",
+          "text": "UI 自动化"
+        },
+        {
+          "key": "C",
+          "text": "验收测试"
+        },
+        {
+          "key": "D",
+          "text": "探索性测试"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查UI自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别UI自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合UI自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_097",
+      "question_type": "choice",
+      "question_category": "Linux",
+      "difficulty": "中级",
+      "stem": "Linux 中查看实时日志追加内容常用命令是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "tail -f"
+        },
+        {
+          "key": "B",
+          "text": "more -f"
+        },
+        {
+          "key": "C",
+          "text": "cat -f"
+        },
+        {
+          "key": "D",
+          "text": "less -f"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查Linux相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别Linux核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合Linux场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_098",
+      "question_type": "choice",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "接口测试中，最适合验证分页功能的断言之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "页大小、总数、页码与数据条数关系"
+        },
+        {
+          "key": "B",
+          "text": "页面背景色"
+        },
+        {
+          "key": "C",
+          "text": "机器 CPU 型号"
+        },
+        {
+          "key": "D",
+          "text": "日志文件编码"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查接口自动化相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别接口自动化核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合接口自动化场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_099",
+      "question_type": "choice",
+      "question_category": "CI/CD",
+      "difficulty": "中级",
+      "stem": "使用 Docker 执行测试的一个主要收益是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "环境一致性更好"
+        },
+        {
+          "key": "B",
+          "text": "必然消除所有缺陷"
+        },
+        {
+          "key": "C",
+          "text": "无需任何监控"
+        },
+        {
+          "key": "D",
+          "text": "不能并行"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查CI/CD相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别CI/CD核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合CI/CD场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_choice_100",
+      "question_type": "choice",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "在数据库测试中，脏读问题与哪类机制密切相关？",
+      "options": [
+        {
+          "key": "A",
+          "text": "事务隔离级别"
+        },
+        {
+          "key": "B",
+          "text": "字符集排序"
+        },
+        {
+          "key": "C",
+          "text": "索引前缀"
+        },
+        {
+          "key": "D",
+          "text": "连接池大小"
+        }
+      ],
+      "answer": "A",
+      "analysis": "本题考查SQL/数据库相关基础概念，正确答案为 A。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "识别SQL/数据库核心概念",
+        "理解题干与选项差异",
+        "能够说明正确答案依据"
+      ],
+      "follow_up": [
+        "请说明你为什么选择这个答案，并结合SQL/数据库场景简要解释。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_001",
+      "question_type": "judge",
+      "question_category": "CI/CD",
+      "difficulty": "初级",
+      "stem": "单元测试越早纳入持续集成，通常越有利于快速发现问题。",
+      "answer": true,
+      "analysis": "本题考查CI/CD相关判断，答案为正确。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与CI/CD相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_002",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "HTTP GET 请求通常不应被设计为产生服务端副作用。",
+      "answer": true,
+      "analysis": "本题考查接口自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_judge_003",
+      "question_type": "judge",
+      "question_category": "UI自动化",
+      "difficulty": "初级",
+      "stem": "UI 自动化覆盖率越高越好，因此应优先替代所有单元测试。",
+      "answer": false,
+      "analysis": "本题考查UI自动化相关判断，答案为错误。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与UI自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_004",
+      "question_type": "judge",
+      "question_category": "Python",
+      "difficulty": "初级",
+      "stem": "pytest fixture 可以用于管理测试前置和后置操作。",
+      "answer": true,
+      "analysis": "本题考查Python相关判断，答案为正确。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与Python相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_005",
+      "question_type": "judge",
+      "question_category": "Linux",
+      "difficulty": "初级",
+      "stem": "Linux 中 chmod 用于修改文件权限。",
+      "answer": true,
+      "analysis": "本题考查Linux相关判断，答案为正确。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与Linux相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_006",
+      "question_type": "judge",
+      "question_category": "SQL/数据库",
+      "difficulty": "初级",
+      "stem": "数据库索引一定会同时提升查询和写入性能。",
+      "answer": false,
+      "analysis": "本题考查SQL/数据库相关判断，答案为错误。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与SQL/数据库相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_007",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "幂等接口被重复调用时，业务结果应保持一致。",
+      "answer": true,
+      "analysis": "本题考查接口自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_008",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "接口自动化中，断言只需要校验状态码即可。",
+      "answer": false,
+      "analysis": "本题考查接口自动化相关判断，答案为错误。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_009",
+      "question_type": "judge",
+      "question_category": "UI自动化",
+      "difficulty": "初级",
+      "stem": "Selenium 显式等待通常比固定 sleep 更稳健。",
+      "answer": true,
+      "analysis": "本题考查UI自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与UI自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_010",
+      "question_type": "judge",
+      "question_category": "测试工程化",
+      "difficulty": "初级",
+      "stem": "测试左移意味着尽早介入需求、设计和开发阶段。",
+      "answer": true,
+      "analysis": "本题考查测试工程化相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试工程化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_judge_011",
+      "question_type": "judge",
+      "question_category": "缓存/中间件",
+      "difficulty": "初级",
+      "stem": "Redis 更适合高频读写和缓存类场景。",
+      "answer": true,
+      "analysis": "本题考查缓存/中间件相关判断，答案为正确。",
+      "knowledge_points": [
+        "缓存/中间件",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与缓存/中间件相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_012",
+      "question_type": "judge",
+      "question_category": "UI自动化",
+      "difficulty": "初级",
+      "stem": "Page Object 模式有助于降低页面定位与业务逻辑的耦合。",
+      "answer": true,
+      "analysis": "本题考查UI自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与UI自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_013",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "所有接口测试都必须依赖真实的第三方服务。",
+      "answer": false,
+      "analysis": "本题考查接口自动化相关判断，答案为错误。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_014",
+      "question_type": "judge",
+      "question_category": "CI/CD",
+      "difficulty": "初级",
+      "stem": "持续集成的一个目标是缩短问题暴露时间。",
+      "answer": true,
+      "analysis": "本题考查CI/CD相关判断，答案为正确。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与CI/CD相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_015",
+      "question_type": "judge",
+      "question_category": "SQL/数据库",
+      "difficulty": "初级",
+      "stem": "SQL 的 DISTINCT 可用于去重查询结果。",
+      "answer": true,
+      "analysis": "本题考查SQL/数据库相关判断，答案为正确。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与SQL/数据库相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_016",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "初级",
+      "stem": "冒烟测试的目标是一次性覆盖全部边界场景。",
+      "answer": false,
+      "analysis": "本题考查测试基础相关判断，答案为错误。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_017",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "初级",
+      "stem": "测试数据污染可能导致自动化用例偶发失败。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_018",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "初级",
+      "stem": "日志分级可以帮助快速筛选关键信息。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_019",
+      "question_type": "judge",
+      "question_category": "Python",
+      "difficulty": "初级",
+      "stem": "HTTP 500 通常表示服务端处理出现异常。",
+      "answer": true,
+      "analysis": "本题考查Python相关判断，答案为正确。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与Python相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_020",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "契约测试主要关注接口输入输出约定是否一致。",
+      "answer": true,
+      "analysis": "本题考查接口自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_021",
+      "question_type": "judge",
+      "question_category": "CI/CD",
+      "difficulty": "初级",
+      "stem": "CI/CD 只对开发有价值，对测试没有帮助。",
+      "answer": false,
+      "analysis": "本题考查CI/CD相关判断，答案为错误。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与CI/CD相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_judge_022",
+      "question_type": "judge",
+      "question_category": "CI/CD",
+      "difficulty": "初级",
+      "stem": "在 Git 中，git add 用于将修改加入暂存区。",
+      "answer": true,
+      "analysis": "本题考查CI/CD相关判断，答案为正确。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与CI/CD相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_023",
+      "question_type": "judge",
+      "question_category": "测试工程化",
+      "difficulty": "初级",
+      "stem": "测试平台化建设的目标之一是复用通用能力、提升效率。",
+      "answer": true,
+      "analysis": "本题考查测试工程化相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试工程化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_024",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "初级",
+      "stem": "只要脚本能跑通，就不需要关注自动化用例的可维护性。",
+      "answer": false,
+      "analysis": "本题考查测试基础相关判断，答案为错误。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_025",
+      "question_type": "judge",
+      "question_category": "性能测试",
+      "difficulty": "初级",
+      "stem": "性能测试只看平均响应时间就足够了。",
+      "answer": false,
+      "analysis": "本题考查性能测试相关判断，答案为错误。",
+      "knowledge_points": [
+        "性能测试",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与性能测试相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_026",
+      "question_type": "judge",
+      "question_category": "性能测试",
+      "difficulty": "初级",
+      "stem": "JMeter 是常见的性能测试工具之一。",
+      "answer": true,
+      "analysis": "本题考查性能测试相关判断，答案为正确。",
+      "knowledge_points": [
+        "性能测试",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与性能测试相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_027",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "HTTP Header 中常可通过 Authorization 传递鉴权信息。",
+      "answer": true,
+      "analysis": "本题考查接口自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_028",
+      "question_type": "judge",
+      "question_category": "测试工程化",
+      "difficulty": "初级",
+      "stem": "测试开发中的公共库应该尽量高内聚、低耦合。",
+      "answer": true,
+      "analysis": "本题考查测试工程化相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试工程化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_029",
+      "question_type": "judge",
+      "question_category": "SQL/数据库",
+      "difficulty": "初级",
+      "stem": "数据库事务隔离级别与脏读、不可重复读等问题相关。",
+      "answer": true,
+      "analysis": "本题考查SQL/数据库相关判断，答案为正确。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与SQL/数据库相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_030",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "接口返回新增非必要字段时，一定应判定为失败。",
+      "answer": false,
+      "analysis": "本题考查接口自动化相关判断，答案为错误。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_031",
+      "question_type": "judge",
+      "question_category": "Linux",
+      "difficulty": "初级",
+      "stem": "在 Linux 中，grep 常用于按关键字过滤文本。",
+      "answer": true,
+      "analysis": "本题考查Linux相关判断，答案为正确。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与Linux相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_032",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "初级",
+      "stem": "使用 mock 可以帮助隔离不稳定的外部依赖。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_033",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "初级",
+      "stem": "自动化脚本中大量使用固定 sleep 往往会降低稳定性和执行效率。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_034",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "初级",
+      "stem": "黑盒测试强调不关注系统内部实现细节。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_035",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "初级",
+      "stem": "git log 可用于查看历史提交记录。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_036",
+      "question_type": "judge",
+      "question_category": "CI/CD",
+      "difficulty": "初级",
+      "stem": "Docker 有助于提升测试环境的一致性。",
+      "answer": true,
+      "analysis": "本题考查CI/CD相关判断，答案为正确。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与CI/CD相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_037",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "接口自动化框架只需要能发请求，不需要有报告和日志能力。",
+      "answer": false,
+      "analysis": "本题考查接口自动化相关判断，答案为错误。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_judge_038",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "断言依据应来自需求、设计或接口契约等可追溯信息。",
+      "answer": true,
+      "analysis": "本题考查接口自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_judge_039",
+      "question_type": "judge",
+      "question_category": "UI自动化",
+      "difficulty": "初级",
+      "stem": "测试金字塔中，UI 自动化通常位于底层且数量最多。",
+      "answer": false,
+      "analysis": "本题考查UI自动化相关判断，答案为错误。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与UI自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_040",
+      "question_type": "judge",
+      "question_category": "缓存/中间件",
+      "difficulty": "初级",
+      "stem": "Kafka 常可用于验证异步消息处理链路。",
+      "answer": true,
+      "analysis": "本题考查缓存/中间件相关判断，答案为正确。",
+      "knowledge_points": [
+        "缓存/中间件",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与缓存/中间件相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_041",
+      "question_type": "judge",
+      "question_category": "Linux",
+      "difficulty": "初级",
+      "stem": "Linux 的 tail -f 可用于实时查看日志追加内容。",
+      "answer": true,
+      "analysis": "本题考查Linux相关判断，答案为正确。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与Linux相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_042",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "初级",
+      "stem": "测试报告的重要价值之一是让项目风险状态透明。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_judge_043",
+      "question_type": "judge",
+      "question_category": "性能测试",
+      "difficulty": "初级",
+      "stem": "性能压测中，吞吐量和响应时间往往需要结合分析。",
+      "answer": true,
+      "analysis": "本题考查性能测试相关判断，答案为正确。",
+      "knowledge_points": [
+        "性能测试",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与性能测试相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_044",
+      "question_type": "judge",
+      "question_category": "SQL/数据库",
+      "difficulty": "初级",
+      "stem": "数据库主键的核心作用之一是唯一标识记录。",
+      "answer": true,
+      "analysis": "本题考查SQL/数据库相关判断，答案为正确。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与SQL/数据库相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_045",
+      "question_type": "judge",
+      "question_category": "Python",
+      "difficulty": "初级",
+      "stem": "pytest 的参数化能力可以减少重复测试代码。",
+      "answer": true,
+      "analysis": "本题考查Python相关判断，答案为正确。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与Python相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_046",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "初级",
+      "stem": "接口测试中，签名校验与安全性密切相关。",
+      "answer": true,
+      "analysis": "本题考查接口自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_047",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "初级",
+      "stem": "只要结果正确，自动化用例是否可重复执行并不重要。",
+      "answer": false,
+      "analysis": "本题考查测试基础相关判断，答案为错误。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_048",
+      "question_type": "judge",
+      "question_category": "UI自动化",
+      "difficulty": "初级",
+      "stem": "环境配置不可追踪通常会增加问题定位难度。",
+      "answer": true,
+      "analysis": "本题考查UI自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与UI自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_049",
+      "question_type": "judge",
+      "question_category": "缓存/中间件",
+      "difficulty": "初级",
+      "stem": "服务熔断降级机制有助于防止故障级联扩散。",
+      "answer": true,
+      "analysis": "本题考查缓存/中间件相关判断，答案为正确。",
+      "knowledge_points": [
+        "缓存/中间件",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与缓存/中间件相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_050",
+      "question_type": "judge",
+      "question_category": "SQL/数据库",
+      "difficulty": "初级",
+      "stem": "单元测试必须连真实数据库才算有效。",
+      "answer": false,
+      "analysis": "本题考查SQL/数据库相关判断，答案为错误。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与SQL/数据库相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_051",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "测试用例设计中的边界值分析通常适合数值范围类输入。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_judge_052",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "接口响应中的时间戳字段更适合校验格式和合理范围，而不是固定值。",
+      "answer": true,
+      "analysis": "本题考查接口自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_053",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "自动化测试回归失败后，应先区分环境问题、脚本问题和真实缺陷。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_054",
+      "question_type": "judge",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "MySQL 的 EXPLAIN 常用于查看 SQL 执行计划。",
+      "answer": true,
+      "analysis": "本题考查SQL/数据库相关判断，答案为正确。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与SQL/数据库相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_055",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "测试开发人员不需要关注代码质量和工程规范。",
+      "answer": false,
+      "analysis": "本题考查测试基础相关判断，答案为错误。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_056",
+      "question_type": "judge",
+      "question_category": "UI自动化",
+      "difficulty": "中级",
+      "stem": "当 UI 页面频繁变化时，应该优先思考是否值得做 UI 自动化。",
+      "answer": true,
+      "analysis": "本题考查UI自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与UI自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_057",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "所有缺陷都适合通过 UI 层自动化来覆盖。",
+      "answer": false,
+      "analysis": "本题考查测试基础相关判断，答案为错误。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_058",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "合理的测试分层有助于提升反馈速度。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_059",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "接口自动化中，请求封装和断言封装都属于常见设计实践。",
+      "answer": true,
+      "analysis": "本题考查接口自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_judge_060",
+      "question_type": "judge",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "数据库索引设计需要结合查询场景，而不是盲目创建。",
+      "answer": true,
+      "analysis": "本题考查SQL/数据库相关判断，答案为正确。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与SQL/数据库相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_judge_061",
+      "question_type": "judge",
+      "question_category": "Linux",
+      "difficulty": "中级",
+      "stem": "Linux 的 find 命令可用于递归查找文件。",
+      "answer": true,
+      "analysis": "本题考查Linux相关判断，答案为正确。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与Linux相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_062",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "接口测试中的分页校验通常应关注页码、页大小和数据条数关系。",
+      "answer": true,
+      "analysis": "本题考查接口自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_063",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "日志越少越好，最好完全不记录失败上下文。",
+      "answer": false,
+      "analysis": "本题考查测试基础相关判断，答案为错误。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_064",
+      "question_type": "judge",
+      "question_category": "测试工程化",
+      "difficulty": "中级",
+      "stem": "测试数据工厂模式有助于快速构造不同场景数据。",
+      "answer": true,
+      "analysis": "本题考查测试工程化相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试工程化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_065",
+      "question_type": "judge",
+      "question_category": "Python",
+      "difficulty": "中级",
+      "stem": "在 Python 中，with 语句有助于正确释放文件等资源。",
+      "answer": true,
+      "analysis": "本题考查Python相关判断，答案为正确。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与Python相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_066",
+      "question_type": "judge",
+      "question_category": "CI/CD",
+      "difficulty": "中级",
+      "stem": "Jenkins 只能用于手工触发任务，不能与代码仓库联动。",
+      "answer": false,
+      "analysis": "本题考查CI/CD相关判断，答案为错误。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与CI/CD相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_067",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "幂等性设计有助于提升接口在重试场景下的稳定性。",
+      "answer": true,
+      "analysis": "本题考查接口自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_judge_068",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "接口返回码为 200 就一定表示业务成功。",
+      "answer": false,
+      "analysis": "本题考查接口自动化相关判断，答案为错误。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_069",
+      "question_type": "judge",
+      "question_category": "性能测试",
+      "difficulty": "中级",
+      "stem": "性能测试中，P95 往往比平均值更能反映尾部延迟。",
+      "answer": true,
+      "analysis": "本题考查性能测试相关判断，答案为正确。",
+      "knowledge_points": [
+        "性能测试",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与性能测试相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_070",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "契约测试能够在一定程度上减少前后端联调风险。",
+      "answer": true,
+      "analysis": "本题考查接口自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_071",
+      "question_type": "judge",
+      "question_category": "测试工程化",
+      "difficulty": "中级",
+      "stem": "公共测试平台应该尽量通过配置化支持多环境切换。",
+      "answer": true,
+      "analysis": "本题考查测试工程化相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试工程化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_072",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "只要自动化脚本最终通过，执行时是否污染数据无需考虑。",
+      "answer": false,
+      "analysis": "本题考查测试基础相关判断，答案为错误。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_073",
+      "question_type": "judge",
+      "question_category": "UI自动化",
+      "difficulty": "中级",
+      "stem": "Selenium 中，稳定唯一的定位方式通常优于绝对 XPath 长链。",
+      "answer": true,
+      "analysis": "本题考查UI自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与UI自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_074",
+      "question_type": "judge",
+      "question_category": "缓存/中间件",
+      "difficulty": "中级",
+      "stem": "消息队列场景测试时，应关注消息重复、积压和顺序等问题。",
+      "answer": true,
+      "analysis": "本题考查缓存/中间件相关判断，答案为正确。",
+      "knowledge_points": [
+        "缓存/中间件",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与缓存/中间件相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_075",
+      "question_type": "judge",
+      "question_category": "测试工程化",
+      "difficulty": "中级",
+      "stem": "测试左移会减少测试对需求阶段的参与。",
+      "answer": false,
+      "analysis": "本题考查测试工程化相关判断，答案为错误。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试工程化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_076",
+      "question_type": "judge",
+      "question_category": "CI/CD",
+      "difficulty": "中级",
+      "stem": "Git 分支管理混乱可能影响持续集成的稳定性。",
+      "answer": true,
+      "analysis": "本题考查CI/CD相关判断，答案为正确。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与CI/CD相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_077",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "接口自动化平台不需要考虑鉴权、环境、数据和报告等能力。",
+      "answer": false,
+      "analysis": "本题考查接口自动化相关判断，答案为错误。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_078",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "服务端日志和链路追踪通常有助于分析接口性能抖动。",
+      "answer": true,
+      "analysis": "本题考查接口自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_079",
+      "question_type": "judge",
+      "question_category": "测试工程化",
+      "difficulty": "中级",
+      "stem": "测试框架中的重试机制可以掩盖 flaky case，因此应谨慎使用。",
+      "answer": true,
+      "analysis": "本题考查测试工程化相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试工程化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_judge_080",
+      "question_type": "judge",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "数据库回滚操作与事务控制密切相关。",
+      "answer": true,
+      "analysis": "本题考查SQL/数据库相关判断，答案为正确。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与SQL/数据库相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_081",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "所有测试用例都应该串行执行，绝不考虑并行。",
+      "answer": false,
+      "analysis": "本题考查测试基础相关判断，答案为错误。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_082",
+      "question_type": "judge",
+      "question_category": "CI/CD",
+      "difficulty": "中级",
+      "stem": "Docker 容器可以由镜像创建而来。",
+      "answer": true,
+      "analysis": "本题考查CI/CD相关判断，答案为正确。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与CI/CD相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_083",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "测试开发中的封装越深越好，不需要考虑可读性。",
+      "answer": false,
+      "analysis": "本题考查测试基础相关判断，答案为错误。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_084",
+      "question_type": "judge",
+      "question_category": "UI自动化",
+      "difficulty": "中级",
+      "stem": "日志、截图、请求响应快照都可能帮助定位自动化失败原因。",
+      "answer": true,
+      "analysis": "本题考查UI自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与UI自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_085",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "安全测试只属于运维范畴，测试开发无需关注。",
+      "answer": false,
+      "analysis": "本题考查测试基础相关判断，答案为错误。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_086",
+      "question_type": "judge",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "接口重放工具可以帮助定位线上与测试环境行为差异。",
+      "answer": true,
+      "analysis": "本题考查接口自动化相关判断，答案为正确。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与接口自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_087",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "自动化测试选型时，应优先覆盖高价值、高频、稳定场景。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_judge_088",
+      "question_type": "judge",
+      "question_category": "CI/CD",
+      "difficulty": "中级",
+      "stem": "持续交付强调让软件保持可发布状态。",
+      "answer": true,
+      "analysis": "本题考查CI/CD相关判断，答案为正确。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与CI/CD相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_089",
+      "question_type": "judge",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "SQL LEFT JOIN 会返回左表全部记录及右表匹配项。",
+      "answer": true,
+      "analysis": "本题考查SQL/数据库相关判断，答案为正确。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与SQL/数据库相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_090",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "测试环境与生产环境越不一致，风险通常越高。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_091",
+      "question_type": "judge",
+      "question_category": "Python",
+      "difficulty": "中级",
+      "stem": "异常处理、日志记录、重试与超时控制都是框架健壮性的一部分。",
+      "answer": true,
+      "analysis": "本题考查Python相关判断，答案为正确。",
+      "knowledge_points": [
+        "Python",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与Python相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达"
+      ]
+    },
+    {
+      "id": "td_judge_092",
+      "question_type": "judge",
+      "question_category": "UI自动化",
+      "difficulty": "中级",
+      "stem": "UI 自动化适合用来替代所有探索性测试。",
+      "answer": false,
+      "analysis": "本题考查UI自动化相关判断，答案为错误。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与UI自动化相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_093",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "参数化测试有助于提高相似场景的复用效率。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_094",
+      "question_type": "judge",
+      "question_category": "性能测试",
+      "difficulty": "中级",
+      "stem": "性能测试前，明确目标指标和场景比盲目压测更重要。",
+      "answer": true,
+      "analysis": "本题考查性能测试相关判断，答案为正确。",
+      "knowledge_points": [
+        "性能测试",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与性能测试相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_095",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "测试人员只需要关注发现缺陷，不需要沉淀质量数据。",
+      "answer": false,
+      "analysis": "本题考查测试基础相关判断，答案为错误。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_096",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "合理的断言应该既不过严也不过松。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_097",
+      "question_type": "judge",
+      "question_category": "Linux",
+      "difficulty": "中级",
+      "stem": "测试平台中的权限和审计能力在多人协作场景下很重要。",
+      "answer": true,
+      "analysis": "本题考查Linux相关判断，答案为正确。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与Linux相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_098",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "自动化用例失败时，首先把失败结果删除掉是最佳实践。",
+      "answer": false,
+      "analysis": "本题考查测试基础相关判断，答案为错误。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_099",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "当外部服务不可控时，可以通过 stub 或 mock 提升测试可重复性。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_judge_100",
+      "question_type": "judge",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "软件质量建设不仅包括测试执行，还包括流程、工具和数据治理。",
+      "answer": true,
+      "analysis": "本题考查测试基础相关判断，答案为正确。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发"
+      ],
+      "reference_points": [
+        "判断题意是否准确",
+        "识别绝对化表述或常见误区",
+        "能给出简要依据"
+      ],
+      "follow_up": [
+        "请解释你的判断依据，并补充一个与测试基础相关的实际例子。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_001",
+      "question_type": "short_answer",
+      "question_category": "CI/CD",
+      "difficulty": "中级",
+      "stem": "请简述测试开发与传统功能测试的主要区别。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "更强调工程化、自动化、平台化能力",
+        "除业务验证外，还关注工具链、框架与数据能力建设",
+        "通常需要更强的编码、架构和持续集成实践能力",
+        "目标是提升质量反馈效率与测试规模化能力"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道CI/CD题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_002",
+      "question_type": "short_answer",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "请说明自动化测试适合优先覆盖哪些场景。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "高频执行场景",
+        "核心主流程/高业务价值场景",
+        "结果稳定、规则明确的场景",
+        "重复手工成本高的回归场景"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道测试基础题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_003",
+      "question_type": "short_answer",
+      "question_category": "UI自动化",
+      "difficulty": "中级",
+      "stem": "什么是 flaky case？常见原因有哪些？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "指偶发失败、重复执行结果不稳定的用例",
+        "常见原因包括共享数据污染、时间依赖、异步未处理、环境不稳定",
+        "定位时需要保留日志、截图和请求响应信息",
+        "治理可从数据隔离、等待机制、环境治理入手"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道UI自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_004",
+      "question_type": "short_answer",
+      "question_category": "测试工程化",
+      "difficulty": "中级",
+      "stem": "请简述测试左移的含义及价值。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "测试活动前置到需求、设计、开发阶段",
+        "通过早介入降低缺陷修复成本",
+        "提升需求可测性和可测试设计质量",
+        "缩短问题暴露周期"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道测试工程化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_005",
+      "question_type": "short_answer",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "接口自动化框架通常应具备哪些核心能力？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "请求封装与鉴权处理",
+        "断言机制与结果校验",
+        "测试数据管理与环境切换",
+        "日志、报告、重试、通知等工程能力"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道接口自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_006",
+      "question_type": "short_answer",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "请说明为什么 UI 自动化不应追求 100% 覆盖。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "维护成本高，页面变化频繁",
+        "执行速度慢，反馈链路长",
+        "很多规则更适合在单元/接口层验证",
+        "应优先覆盖高价值且稳定的关键路径"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道接口自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_007",
+      "question_type": "short_answer",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "简述测试金字塔的核心思想。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "底层单元测试数量最多、反馈最快",
+        "中层接口/服务测试平衡业务覆盖与执行效率",
+        "顶层 UI 自动化数量较少，覆盖关键端到端流程",
+        "目的是以较低成本获得较高质量反馈"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道接口自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_008",
+      "question_type": "short_answer",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "请说明边界值分析法的适用场景与基本思路。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "适用于输入范围、长度、数量、额度等边界敏感场景",
+        "重点覆盖最小值、最大值、临界点及其相邻值",
+        "可与等价类方法结合使用",
+        "有助于发现边界处理缺陷"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道测试基础题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_009",
+      "question_type": "short_answer",
+      "question_category": "性能测试",
+      "difficulty": "中级",
+      "stem": "性能测试前应准备哪些关键信息？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "性能测试",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "明确目标指标，如 TPS、响应时间、资源利用率",
+        "明确测试场景和业务模型",
+        "准备环境、数据和监控手段",
+        "确认压测范围、风险和回滚预案"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道性能测试题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_010",
+      "question_type": "short_answer",
+      "question_category": "Python",
+      "difficulty": "中级",
+      "stem": "请说明 mock/stub 在测试中的作用。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "Python",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "隔离不稳定或不可控的外部依赖",
+        "加快问题定位与场景构造",
+        "支持异常分支、边界分支和稀缺场景模拟",
+        "提升测试的可重复性与执行效率"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道Python题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_011",
+      "question_type": "short_answer",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "自动化测试中为什么要做测试数据治理？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "避免共享数据污染",
+        "保证用例可重复执行",
+        "支持并行执行与批量回归",
+        "便于构造复杂场景并在结束后清理"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道测试基础题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_012",
+      "question_type": "short_answer",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "简述持续集成对测试工作的价值。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "让代码变更被更快验证",
+        "自动触发单元、接口、回归等测试",
+        "缩短缺陷发现时间",
+        "提升发布前质量门禁能力"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道接口自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_013",
+      "question_type": "short_answer",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "如何理解接口契约测试？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "围绕接口输入输出约定进行验证",
+        "检查字段、类型、必填项、兼容性等契约内容",
+        "帮助前后端并行开发与联调",
+        "可降低因接口变更导致的集成风险"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道接口自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_014",
+      "question_type": "short_answer",
+      "question_category": "Python",
+      "difficulty": "中级",
+      "stem": "请简述一个可维护的 pytest 框架结构应包含哪些层次。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "Python",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "用例层：组织测试场景",
+        "业务/接口封装层：沉淀调用逻辑",
+        "公共能力层：日志、配置、断言、工具函数",
+        "数据与环境层：测试数据、配置管理、fixture 管理"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道Python题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_015",
+      "question_type": "short_answer",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "为什么说日志是自动化框架的重要基础设施？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "帮助还原执行过程",
+        "支持快速区分环境问题、脚本问题和真实缺陷",
+        "便于沉淀失败上下文与统计分析",
+        "为平台告警与问题追踪提供基础数据"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道测试基础题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_016",
+      "question_type": "short_answer",
+      "question_category": "测试工程化",
+      "difficulty": "中级",
+      "stem": "请说明测试平台化建设通常要解决哪些问题。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "重复性工作自动化",
+        "通用能力复用，如环境、数据、报告、调度",
+        "质量数据统一沉淀与展示",
+        "提升团队规模化协作效率"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道测试工程化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_017",
+      "question_type": "short_answer",
+      "question_category": "Python",
+      "difficulty": "中级",
+      "stem": "数据库测试中常见的关注点有哪些？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "Python",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "增删改查正确性",
+        "事务一致性与隔离级别",
+        "索引与执行计划",
+        "异常数据、并发与回滚场景"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道Python题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_018",
+      "question_type": "short_answer",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "请简述幂等性的定义及在接口测试中的验证思路。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "同一请求重复执行结果应保持一致或可接受",
+        "重点关注重复提交、网络重试等场景",
+        "验证业务结果、状态变化和数据条数",
+        "必要时结合数据库或日志校验"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道SQL/数据库题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_019",
+      "question_type": "short_answer",
+      "question_category": "UI自动化",
+      "difficulty": "中级",
+      "stem": "如何提升 UI 自动化脚本的稳定性？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "使用稳定唯一的定位方式",
+        "优先显式等待而非固定 sleep",
+        "减少环境抖动和共享状态依赖",
+        "控制覆盖范围并加强失败诊断信息"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道UI自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_020",
+      "question_type": "short_answer",
+      "question_category": "性能测试",
+      "difficulty": "中级",
+      "stem": "请说明性能测试报告应至少包含哪些内容。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "性能测试",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "测试背景、场景和方法",
+        "关键指标结果与趋势，如 TPS、RT、错误率",
+        "资源监控与瓶颈分析",
+        "问题结论、风险判断与优化建议"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道性能测试题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_021",
+      "question_type": "short_answer",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "为什么要将测试逻辑与测试数据分离？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "提升复用性与可维护性",
+        "便于参数化覆盖更多场景",
+        "减少硬编码导致的修改成本",
+        "支持不同环境和不同数据集切换"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道测试基础题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_022",
+      "question_type": "short_answer",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "简述 CI/CD 流水线中常见的质量门禁。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "编译/静态检查通过",
+        "单元测试通过与覆盖率阈值",
+        "接口/回归测试结果达标",
+        "镜像构建、制品发布和审批规则满足要求"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道接口自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_023",
+      "question_type": "short_answer",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "接口测试中除了状态码，还应关注哪些断言点？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "返回体结构与业务码",
+        "关键字段值与字段类型",
+        "响应时间与稳定性",
+        "副作用结果，如数据库或消息状态变化"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道SQL/数据库题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_024",
+      "question_type": "short_answer",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "请简述为什么需要环境配置管理。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "保证不同环境参数可追踪、可切换",
+        "减少手工改配置带来的风险",
+        "提升发布、回归和排查效率",
+        "支持同一套脚本在多环境复用"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道测试基础题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_025",
+      "question_type": "short_answer",
+      "question_category": "UI自动化",
+      "difficulty": "中级",
+      "stem": "如何理解高内聚、低耦合在测试工具开发中的意义？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "模块职责清晰，便于定位和替换",
+        "减少局部修改对全局的影响",
+        "利于复用与扩展",
+        "有助于平台长期维护"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道UI自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_026",
+      "question_type": "short_answer",
+      "question_category": "Python",
+      "difficulty": "中级",
+      "stem": "请说明消息队列场景测试常见关注点。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "Python",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "消息是否丢失、重复、乱序",
+        "消费延迟和积压情况",
+        "异常重试与死信处理",
+        "上下游链路一致性验证"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道Python题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_027",
+      "question_type": "short_answer",
+      "question_category": "CI/CD",
+      "difficulty": "中级",
+      "stem": "为什么自动化框架需要支持多环境执行？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "适配开发、测试、预发等不同环境",
+        "便于回归、验收和问题复现",
+        "减少脚本复制与硬编码",
+        "提升流水线接入效率"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道CI/CD题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_028",
+      "question_type": "short_answer",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "简述在接口自动化中如何做鉴权管理。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "统一封装 token/cookie/appKey 等认证逻辑",
+        "支持自动刷新与失效处理",
+        "通过配置或环境隔离不同账号体系",
+        "避免在用例层重复写鉴权细节"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道接口自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_029",
+      "question_type": "short_answer",
+      "question_category": "测试工程化",
+      "difficulty": "中级",
+      "stem": "什么是测试数据工厂模式？有什么收益？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "将测试数据构造抽象为统一工厂/生成器",
+        "快速生成符合规则的数据对象",
+        "减少重复造数据代码",
+        "方便扩展复杂业务场景"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道测试工程化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_030",
+      "question_type": "short_answer",
+      "question_category": "性能测试",
+      "difficulty": "中级",
+      "stem": "请简述为什么性能测试不能只看平均响应时间。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "性能测试",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "平均值会掩盖长尾延迟",
+        "P95/P99 更能反映用户体验波动",
+        "还需结合错误率和吞吐量",
+        "需结合资源指标判断瓶颈"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道性能测试题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_031",
+      "question_type": "short_answer",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "如何做自动化回归用例的分层与分级？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "按层次区分单元、接口、UI",
+        "按价值区分冒烟、核心回归、全量回归",
+        "优先高频执行高价值且稳定的用例",
+        "结合执行成本和时效安排触发策略"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道接口自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_032",
+      "question_type": "short_answer",
+      "question_category": "CI/CD",
+      "difficulty": "中级",
+      "stem": "请说明在测试中使用 Docker 的主要收益。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "CI/CD",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "提高环境一致性",
+        "方便依赖打包和快速部署",
+        "利于流水线和并行执行",
+        "降低“本地能跑、环境失败”的问题"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道CI/CD题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_033",
+      "question_type": "short_answer",
+      "question_category": "接口自动化",
+      "difficulty": "中级",
+      "stem": "简述如何设计接口自动化中的断言框架。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "支持基础断言与自定义断言扩展",
+        "支持 JSONPath/正则/表达式等多种方式",
+        "断言结果需有清晰报错信息",
+        "必要时支持软断言与聚合展示"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道接口自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_034",
+      "question_type": "short_answer",
+      "question_category": "测试基础",
+      "difficulty": "中级",
+      "stem": "为什么说测试报告不仅是结果汇总，更是决策输入？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "它反映当前质量风险状态",
+        "帮助团队决定是否发布、回滚或继续观察",
+        "能沉淀趋势数据支持管理决策",
+        "应包含结论、影响范围和建议"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道测试基础题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_035",
+      "question_type": "short_answer",
+      "question_category": "SQL/数据库",
+      "difficulty": "中级",
+      "stem": "请说明数据库索引设计在测试中的验证思路。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "识别高频查询与过滤条件",
+        "使用 EXPLAIN 查看执行计划",
+        "关注是否命中索引及扫描行数",
+        "平衡查询收益与写入成本"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道SQL/数据库题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_036",
+      "question_type": "short_answer",
+      "question_category": "Python",
+      "difficulty": "高级",
+      "stem": "简述测试开发常见的工程规范要求。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "Python",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "代码规范与静态检查",
+        "模块化设计与单元测试",
+        "日志、异常处理、配置管理",
+        "文档与变更记录完善"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道Python题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_037",
+      "question_type": "short_answer",
+      "question_category": "SQL/数据库",
+      "difficulty": "高级",
+      "stem": "如何定位接口性能抖动问题？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "SQL/数据库",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "先确认是否可稳定复现",
+        "结合链路追踪、服务日志、数据库与缓存监控",
+        "区分网络、依赖服务、资源瓶颈等因素",
+        "必要时缩小变量逐步排查"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道SQL/数据库题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_038",
+      "question_type": "short_answer",
+      "question_category": "UI自动化",
+      "difficulty": "高级",
+      "stem": "请说明为什么要保留失败用例的请求与响应快照。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "帮助快速复现和定位问题",
+        "便于和成功样本进行对比",
+        "支持后续缺陷分析与审计",
+        "减少口头沟通成本"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道UI自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_039",
+      "question_type": "short_answer",
+      "question_category": "UI自动化",
+      "difficulty": "高级",
+      "stem": "简述测试开发人员应具备的核心能力结构。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "测试理论与业务理解",
+        "编程与脚本开发能力",
+        "框架设计、平台建设与工程化能力",
+        "数据分析、问题定位与沟通协作能力"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道UI自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_040",
+      "question_type": "short_answer",
+      "question_category": "测试基础",
+      "difficulty": "高级",
+      "stem": "什么是冒烟测试？其作用是什么？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "对核心流程和关键能力做快速验证",
+        "用于判断版本是否具备继续深入测试条件",
+        "执行范围小、反馈速度快",
+        "常作为发布前基础门禁之一"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道测试基础题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_041",
+      "question_type": "short_answer",
+      "question_category": "接口自动化",
+      "difficulty": "高级",
+      "stem": "请简述接口自动化如何支持数据驱动。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "接口自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "将输入、预期和依赖参数外置",
+        "通过参数化批量执行同类场景",
+        "支持按数据标识区分不同业务场景",
+        "保持测试逻辑稳定、数据灵活变化"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道接口自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_042",
+      "question_type": "short_answer",
+      "question_category": "Linux",
+      "difficulty": "高级",
+      "stem": "为什么在多人协作平台中需要权限与审计能力？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "避免误操作影响公共资源",
+        "保证敏感数据和配置安全",
+        "可追踪谁在何时做了什么变更",
+        "便于问题追责与合规管理"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道Linux题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_043",
+      "question_type": "short_answer",
+      "question_category": "UI自动化",
+      "difficulty": "高级",
+      "stem": "请说明 Selenium 中等待机制设计的原则。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "优先等待条件而非固定时间",
+        "等待与页面状态变化绑定",
+        "避免全局过长等待拖慢执行",
+        "在失败时输出足够上下文信息"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道UI自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_044",
+      "question_type": "short_answer",
+      "question_category": "Python",
+      "difficulty": "高级",
+      "stem": "简述从需求评审阶段如何提升可测试性。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "Python",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "明确业务规则和边界条件",
+        "识别歧义、隐性约束和异常流程",
+        "提前讨论可观测性、埋点和日志需求",
+        "推动接口契约和验收标准清晰化"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道Python题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_045",
+      "question_type": "short_answer",
+      "question_category": "UI自动化",
+      "difficulty": "高级",
+      "stem": "如何理解质量平台中的“可观测性”能力？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "对测试执行、系统状态和质量数据具备可见性",
+        "能查看日志、指标、链路和告警",
+        "帮助快速定位问题与分析趋势",
+        "是质量治理闭环的重要基础"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道UI自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_046",
+      "question_type": "short_answer",
+      "question_category": "测试工程化",
+      "difficulty": "高级",
+      "stem": "请简述测试环境脏乱差会带来哪些影响。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "测试工程化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "导致问题难以复现",
+        "增加 flaky case 和排查成本",
+        "降低回归结果可信度",
+        "拖慢团队协作效率"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道测试工程化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_047",
+      "question_type": "short_answer",
+      "question_category": "测试基础",
+      "difficulty": "高级",
+      "stem": "自动化测试中为什么要避免强耦合断言？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "过严断言会导致无效失败增多",
+        "不利于兼容合理变更",
+        "会提高脚本维护成本",
+        "应聚焦关键契约和业务结果"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道测试基础题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_048",
+      "question_type": "short_answer",
+      "question_category": "Linux",
+      "difficulty": "高级",
+      "stem": "请说明如何设计测试任务调度与执行平台。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "Linux",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "支持定时、手动、事件触发等多种方式",
+        "支持并发、队列、重试和资源隔离",
+        "记录执行日志、报告和通知",
+        "支持权限控制与历史追溯"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道Linux题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_049",
+      "question_type": "short_answer",
+      "question_category": "UI自动化",
+      "difficulty": "高级",
+      "stem": "简述一次完整缺陷定位通常包含哪些步骤。",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "UI自动化",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "确认现象与影响范围",
+        "收集日志、截图、请求响应和监控信息",
+        "划分环境/脚本/业务代码等问题边界",
+        "形成初步根因并推动修复验证"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道UI自动化题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "td_short_050",
+      "question_type": "short_answer",
+      "question_category": "测试基础",
+      "difficulty": "高级",
+      "stem": "为什么自动化测试也需要代码评审？",
+      "answer": "",
+      "analysis": "本题为简答题，可围绕参考要点从概念、价值、场景、风险与落地做法展开回答。",
+      "knowledge_points": [
+        "测试基础",
+        "测试开发",
+        "工程化"
+      ],
+      "reference_points": [
+        "保证可读性、可维护性和一致性",
+        "提前发现设计缺陷和风险",
+        "促进团队经验沉淀",
+        "减少公共框架被误用的可能"
+      ],
+      "follow_up": [
+        "请结合实际项目，进一步展开说明这道测试基础题涉及的设计思路、风险点或落地做法。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    }
+  ]
+}

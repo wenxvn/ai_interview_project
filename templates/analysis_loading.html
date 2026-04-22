@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block title %}AI分析中{% endblock %}
+
+{% block content %}
+<div class="loading-shell">
+    <div class="loading-card">
+        <div class="loading-badge">AI Analysis Pipeline</div>
+        <div class="loading-orbit">
+            <div class="loading-core"></div>
+            <div class="loading-ring loading-ring-a"></div>
+            <div class="loading-ring loading-ring-b"></div>
+        </div>
+        <h1>{{ ai_name }} 正在生成本轮面试分析</h1>
+        <p class="loading-subtitle">
+            正在整理 <strong>{{ job_label }}</strong> 岗位的答题数据、题型表现与阶段性建议，请稍候片刻。
+        </p>
+
+        <div class="loading-steps">
+            <div class="loading-step active">
+                <span></span>
+                <div>
+                    <h3>步骤一：题目行为收集</h3>
+                    <p>正在汇总客观题作答结果与主观题提交情况。</p>
+                </div>
+            </div>
+            <div class="loading-step active">
+                <span></span>
+                <div>
+                    <h3>步骤二：能力标签映射</h3>
+                    <p>正在匹配技术基础、逻辑表达与岗位贴合度标签。</p>
+                </div>
+            </div>
+            <div class="loading-step active">
+                <span></span>
+                <div>
+                    <h3>步骤三：生成演示报告</h3>
+                    <p>正在装配总分、优势亮点、待提升项与训练建议。</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="loading-progress">
+            <div class="loading-progress-bar"></div>
+        </div>
+        <p class="loading-tip">演示模式已开启，本页将在数秒后自动跳转到 {{ ai_name }} 分析界面。</p>
+    </div>
+</div>
+
+<script>
+    setTimeout(function () {
+        window.location.href = "/report";
+    }, 2600);
+</script>
+{% endblock %}

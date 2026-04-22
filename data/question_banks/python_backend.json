@@ -1,0 +1,8090 @@
+{
+  "job_id": "python_backend",
+  "job_label": "Python 后端开发",
+  "questions": [
+    {
+      "id": "pb_choice_001",
+      "question_type": "choice",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "在 Python Web 项目中，通常用于隔离依赖环境的工具是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "pip freeze"
+        },
+        {
+          "key": "B",
+          "text": "venv"
+        },
+        {
+          "key": "C",
+          "text": "gunicorn"
+        },
+        {
+          "key": "D",
+          "text": "pytest"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Python基础相关基础知识。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_002",
+      "question_type": "choice",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "关于 WSGI 与 ASGI 的说法，正确的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "WSGI 天生支持 WebSocket"
+        },
+        {
+          "key": "B",
+          "text": "ASGI 更适合异步应用"
+        },
+        {
+          "key": "C",
+          "text": "ASGI 不能处理 HTTP"
+        },
+        {
+          "key": "D",
+          "text": "WSGI 只能运行在 Windows"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查综合相关基础知识。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_003",
+      "question_type": "choice",
+      "question_category": "FastAPI",
+      "difficulty": "初级",
+      "stem": "FastAPI 中用于定义 GET 接口的装饰器通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "@app.post"
+        },
+        {
+          "key": "B",
+          "text": "@app.get"
+        },
+        {
+          "key": "C",
+          "text": "@router.model"
+        },
+        {
+          "key": "D",
+          "text": "@api.fetch"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查FastAPI相关基础知识。",
+      "knowledge_points": [
+        "FastAPI",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_004",
+      "question_type": "choice",
+      "question_category": "Flask",
+      "difficulty": "初级",
+      "stem": "Flask 中获取查询参数通常使用？",
+      "options": [
+        {
+          "key": "A",
+          "text": "request.query"
+        },
+        {
+          "key": "B",
+          "text": "request.args"
+        },
+        {
+          "key": "C",
+          "text": "request.form"
+        },
+        {
+          "key": "D",
+          "text": "request.body_json"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Flask相关基础知识。",
+      "knowledge_points": [
+        "Flask",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_005",
+      "question_type": "choice",
+      "question_category": "Django",
+      "difficulty": "初级",
+      "stem": "Django 中执行数据库迁移的常用命令是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "python manage.py run"
+        },
+        {
+          "key": "B",
+          "text": "python manage.py migrate"
+        },
+        {
+          "key": "C",
+          "text": "python manage.py collectstatic"
+        },
+        {
+          "key": "D",
+          "text": "python manage.py shell"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Django相关基础知识。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_006",
+      "question_type": "choice",
+      "question_category": "异步与并发",
+      "difficulty": "中级",
+      "stem": "Python 中用于协程定义的关键字是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "yield"
+        },
+        {
+          "key": "B",
+          "text": "lambda"
+        },
+        {
+          "key": "C",
+          "text": "async"
+        },
+        {
+          "key": "D",
+          "text": "global"
+        }
+      ],
+      "answer": "C",
+      "analysis": "正确答案是 C。该题考查异步与并发相关基础知识。",
+      "knowledge_points": [
+        "异步与并发",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 C",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_007",
+      "question_type": "choice",
+      "question_category": "异步与并发",
+      "difficulty": "中级",
+      "stem": "在 asyncio 中暂停当前协程而不阻塞事件循环，通常使用？",
+      "options": [
+        {
+          "key": "A",
+          "text": "time.sleep()"
+        },
+        {
+          "key": "B",
+          "text": "await asyncio.sleep()"
+        },
+        {
+          "key": "C",
+          "text": "threading.sleep()"
+        },
+        {
+          "key": "D",
+          "text": "os.sleep()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查异步与并发相关基础知识。",
+      "knowledge_points": [
+        "异步与并发",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_008",
+      "question_type": "choice",
+      "question_category": "综合",
+      "difficulty": "初级",
+      "stem": "JSON Web Token 的典型组成不包括？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Header"
+        },
+        {
+          "key": "B",
+          "text": "Payload"
+        },
+        {
+          "key": "C",
+          "text": "Signature"
+        },
+        {
+          "key": "D",
+          "text": "SessionID Table"
+        }
+      ],
+      "answer": "D",
+      "analysis": "正确答案是 D。该题考查综合相关基础知识。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 D",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_009",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "RESTful API 中，创建资源通常使用的 HTTP 方法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "GET"
+        },
+        {
+          "key": "B",
+          "text": "POST"
+        },
+        {
+          "key": "C",
+          "text": "DELETE"
+        },
+        {
+          "key": "D",
+          "text": "HEAD"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_010",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "初级",
+      "stem": "HTTP 状态码 404 表示？",
+      "options": [
+        {
+          "key": "A",
+          "text": "服务器错误"
+        },
+        {
+          "key": "B",
+          "text": "未授权"
+        },
+        {
+          "key": "C",
+          "text": "资源未找到"
+        },
+        {
+          "key": "D",
+          "text": "参数错误"
+        }
+      ],
+      "answer": "C",
+      "analysis": "正确答案是 C。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 C",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_011",
+      "question_type": "choice",
+      "question_category": "Flask",
+      "difficulty": "初级",
+      "stem": "Flask 中用于返回 JSON 响应的常用辅助函数是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "render_json()"
+        },
+        {
+          "key": "B",
+          "text": "jsonify()"
+        },
+        {
+          "key": "C",
+          "text": "to_json()"
+        },
+        {
+          "key": "D",
+          "text": "response_json()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Flask相关基础知识。",
+      "knowledge_points": [
+        "Flask",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_012",
+      "question_type": "choice",
+      "question_category": "Django",
+      "difficulty": "初级",
+      "stem": "Django ORM 中获取全部对象常用？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Model.select_all()"
+        },
+        {
+          "key": "B",
+          "text": "Model.objects.all()"
+        },
+        {
+          "key": "C",
+          "text": "Model.fetch()"
+        },
+        {
+          "key": "D",
+          "text": "Model.query.all_items()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Django相关基础知识。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_013",
+      "question_type": "choice",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "SQLAlchemy 中将对象写入数据库后提交事务一般调用？",
+      "options": [
+        {
+          "key": "A",
+          "text": "session.push()"
+        },
+        {
+          "key": "B",
+          "text": "session.commit()"
+        },
+        {
+          "key": "C",
+          "text": "session.flush_all()"
+        },
+        {
+          "key": "D",
+          "text": "session.close()"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查数据库相关基础知识。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_014",
+      "question_type": "choice",
+      "question_category": "缓存与消息队列",
+      "difficulty": "中级",
+      "stem": "Celery 主要用于处理哪类任务？",
+      "options": [
+        {
+          "key": "A",
+          "text": "静态文件托管"
+        },
+        {
+          "key": "B",
+          "text": "异步/定时任务"
+        },
+        {
+          "key": "C",
+          "text": "模板渲染"
+        },
+        {
+          "key": "D",
+          "text": "数据库建表"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查缓存与消息队列相关基础知识。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_015",
+      "question_type": "choice",
+      "question_category": "缓存与消息队列",
+      "difficulty": "初级",
+      "stem": "Redis 最常见的使用场景之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "替代 Python 解释器"
+        },
+        {
+          "key": "B",
+          "text": "缓存与会话存储"
+        },
+        {
+          "key": "C",
+          "text": "编译 C 扩展"
+        },
+        {
+          "key": "D",
+          "text": "渲染 HTML 模板"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查缓存与消息队列相关基础知识。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_016",
+      "question_type": "choice",
+      "question_category": "Django",
+      "difficulty": "初级",
+      "stem": "在生产环境中，Django 的 DEBUG 设置通常应为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        },
+        {
+          "key": "C",
+          "text": "1"
+        },
+        {
+          "key": "D",
+          "text": "Auto"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Django相关基础知识。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_017",
+      "question_type": "choice",
+      "question_category": "异步与并发",
+      "difficulty": "中级",
+      "stem": "关于 Python 的 GIL，下列说法正确的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "会阻止多线程中的 I/O 并发"
+        },
+        {
+          "key": "B",
+          "text": "对 CPU 密集型线程有明显限制"
+        },
+        {
+          "key": "C",
+          "text": "只存在于 PyPy 中"
+        },
+        {
+          "key": "D",
+          "text": "会让多进程失效"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查异步与并发相关基础知识。",
+      "knowledge_points": [
+        "异步与并发",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_018",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "接口幂等性通常意味着？",
+      "options": [
+        {
+          "key": "A",
+          "text": "请求一定成功"
+        },
+        {
+          "key": "B",
+          "text": "同一请求多次执行结果一致"
+        },
+        {
+          "key": "C",
+          "text": "请求一定无副作用"
+        },
+        {
+          "key": "D",
+          "text": "只允许 GET 方法"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_019",
+      "question_type": "choice",
+      "question_category": "安全",
+      "difficulty": "中级",
+      "stem": "处理用户密码时，更推荐的做法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "明文保存"
+        },
+        {
+          "key": "B",
+          "text": "可逆加密保存"
+        },
+        {
+          "key": "C",
+          "text": "哈希加盐后保存"
+        },
+        {
+          "key": "D",
+          "text": "保存到前端 LocalStorage"
+        }
+      ],
+      "answer": "C",
+      "analysis": "正确答案是 C。该题考查安全相关基础知识。",
+      "knowledge_points": [
+        "安全",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 C",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_020",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "下面哪个库常用于 Python 中发送 HTTP 请求？",
+      "options": [
+        {
+          "key": "A",
+          "text": "requests"
+        },
+        {
+          "key": "B",
+          "text": "numpy"
+        },
+        {
+          "key": "C",
+          "text": "black"
+        },
+        {
+          "key": "D",
+          "text": "jinja2"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_021",
+      "question_type": "choice",
+      "question_category": "FastAPI",
+      "difficulty": "初级",
+      "stem": "FastAPI 自动生成交互式接口文档通常依赖？",
+      "options": [
+        {
+          "key": "A",
+          "text": "OpenAPI/Swagger"
+        },
+        {
+          "key": "B",
+          "text": "WSGI 规范文件"
+        },
+        {
+          "key": "C",
+          "text": "pytest"
+        },
+        {
+          "key": "D",
+          "text": "Celery Beat"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查FastAPI相关基础知识。",
+      "knowledge_points": [
+        "FastAPI",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_022",
+      "question_type": "choice",
+      "question_category": "Django",
+      "difficulty": "初级",
+      "stem": "Django 中定义 URL 路由常见文件是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "views.py"
+        },
+        {
+          "key": "B",
+          "text": "urls.py"
+        },
+        {
+          "key": "C",
+          "text": "models.py"
+        },
+        {
+          "key": "D",
+          "text": "admin.py"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Django相关基础知识。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_023",
+      "question_type": "choice",
+      "question_category": "Flask",
+      "difficulty": "初级",
+      "stem": "Flask 中用于保存当前请求上下文信息的对象不包括？",
+      "options": [
+        {
+          "key": "A",
+          "text": "request"
+        },
+        {
+          "key": "B",
+          "text": "session"
+        },
+        {
+          "key": "C",
+          "text": "g"
+        },
+        {
+          "key": "D",
+          "text": "threadpool"
+        }
+      ],
+      "answer": "D",
+      "analysis": "正确答案是 D。该题考查Flask相关基础知识。",
+      "knowledge_points": [
+        "Flask",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 D",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_024",
+      "question_type": "choice",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "Python 后端中常见的 ORM 作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "生成前端页面"
+        },
+        {
+          "key": "B",
+          "text": "对象与关系数据库映射"
+        },
+        {
+          "key": "C",
+          "text": "编译 Python 代码"
+        },
+        {
+          "key": "D",
+          "text": "处理网络抓包"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查数据库相关基础知识。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_025",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "当接口需要返回“无内容但成功”时，常见状态码是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "200"
+        },
+        {
+          "key": "B",
+          "text": "201"
+        },
+        {
+          "key": "C",
+          "text": "204"
+        },
+        {
+          "key": "D",
+          "text": "301"
+        }
+      ],
+      "answer": "C",
+      "analysis": "正确答案是 C。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 C",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_026",
+      "question_type": "choice",
+      "question_category": "部署与运维",
+      "difficulty": "初级",
+      "stem": "在 Docker 中描述镜像构建步骤的文件通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "docker.yaml"
+        },
+        {
+          "key": "B",
+          "text": "requirements.lock"
+        },
+        {
+          "key": "C",
+          "text": "Dockerfile"
+        },
+        {
+          "key": "D",
+          "text": "compose.txt"
+        }
+      ],
+      "answer": "C",
+      "analysis": "正确答案是 C。该题考查部署与运维相关基础知识。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 C",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_027",
+      "question_type": "choice",
+      "question_category": "部署与运维",
+      "difficulty": "初级",
+      "stem": "Nginx 在 Python 后端部署中常用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "直接解释 Python 字节码"
+        },
+        {
+          "key": "B",
+          "text": "反向代理与静态资源分发"
+        },
+        {
+          "key": "C",
+          "text": "数据库迁移"
+        },
+        {
+          "key": "D",
+          "text": "单元测试"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查部署与运维相关基础知识。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_028",
+      "question_type": "choice",
+      "question_category": "测试",
+      "difficulty": "初级",
+      "stem": "pytest 中用于声明夹具的装饰器是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "@fixture"
+        },
+        {
+          "key": "B",
+          "text": "@pytest.fixture"
+        },
+        {
+          "key": "C",
+          "text": "@test.fixture"
+        },
+        {
+          "key": "D",
+          "text": "@pytest.case"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查测试相关基础知识。",
+      "knowledge_points": [
+        "测试",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_029",
+      "question_type": "choice",
+      "question_category": "缓存与消息队列",
+      "difficulty": "中级",
+      "stem": "下面哪个更适合存储一次性验证码？",
+      "options": [
+        {
+          "key": "A",
+          "text": "本地源码文件"
+        },
+        {
+          "key": "B",
+          "text": "Redis 并设置过期时间"
+        },
+        {
+          "key": "C",
+          "text": "requirements.txt"
+        },
+        {
+          "key": "D",
+          "text": "HTML 模板"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查缓存与消息队列相关基础知识。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_030",
+      "question_type": "choice",
+      "question_category": "FastAPI",
+      "difficulty": "初级",
+      "stem": "FastAPI 中声明路径参数类型的主要价值是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "自动生成 Docker 镜像"
+        },
+        {
+          "key": "B",
+          "text": "参数校验与文档生成"
+        },
+        {
+          "key": "C",
+          "text": "自动创建数据库"
+        },
+        {
+          "key": "D",
+          "text": "替代日志系统"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查FastAPI相关基础知识。",
+      "knowledge_points": [
+        "FastAPI",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_031",
+      "question_type": "choice",
+      "question_category": "Django",
+      "difficulty": "初级",
+      "stem": "Django 中 ModelSerializer 属于哪个常用扩展？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Django REST framework"
+        },
+        {
+          "key": "B",
+          "text": "Celery"
+        },
+        {
+          "key": "C",
+          "text": "Gunicorn"
+        },
+        {
+          "key": "D",
+          "text": "Alembic"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查Django相关基础知识。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_032",
+      "question_type": "choice",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "SQL 注入的主要防护方式之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "拼接字符串 SQL"
+        },
+        {
+          "key": "B",
+          "text": "参数化查询"
+        },
+        {
+          "key": "C",
+          "text": "关闭数据库"
+        },
+        {
+          "key": "D",
+          "text": "使用 GET 请求"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查数据库相关基础知识。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_033",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "处理跨域请求时，服务端通常需要配置？",
+      "options": [
+        {
+          "key": "A",
+          "text": "ORM 映射"
+        },
+        {
+          "key": "B",
+          "text": "CORS"
+        },
+        {
+          "key": "C",
+          "text": "GIL"
+        },
+        {
+          "key": "D",
+          "text": "SSH"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_034",
+      "question_type": "choice",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "在 Python 中捕获所有标准异常通常使用？",
+      "options": [
+        {
+          "key": "A",
+          "text": "except Exception:"
+        },
+        {
+          "key": "B",
+          "text": "except Any:"
+        },
+        {
+          "key": "C",
+          "text": "except ErrorAll:"
+        },
+        {
+          "key": "D",
+          "text": "except *:"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查Python基础相关基础知识。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_035",
+      "question_type": "choice",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "日志中最不应该直接记录的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "接口耗时"
+        },
+        {
+          "key": "B",
+          "text": "错误堆栈"
+        },
+        {
+          "key": "C",
+          "text": "明文密码"
+        },
+        {
+          "key": "D",
+          "text": "请求路径"
+        }
+      ],
+      "answer": "C",
+      "analysis": "正确答案是 C。该题考查综合相关基础知识。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 C",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_036",
+      "question_type": "choice",
+      "question_category": "FastAPI",
+      "difficulty": "中级",
+      "stem": "Uvicorn 主要用于运行哪类应用？",
+      "options": [
+        {
+          "key": "A",
+          "text": "ASGI 应用"
+        },
+        {
+          "key": "B",
+          "text": "仅 SQL 数据库"
+        },
+        {
+          "key": "C",
+          "text": "仅 Windows 服务"
+        },
+        {
+          "key": "D",
+          "text": "前端静态页面"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查FastAPI相关基础知识。",
+      "knowledge_points": [
+        "FastAPI",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_037",
+      "question_type": "choice",
+      "question_category": "部署与运维",
+      "difficulty": "中级",
+      "stem": "Gunicorn 更常用于运行哪类应用？",
+      "options": [
+        {
+          "key": "A",
+          "text": "WSGI 应用"
+        },
+        {
+          "key": "B",
+          "text": "Redis Server"
+        },
+        {
+          "key": "C",
+          "text": "Nginx 模块"
+        },
+        {
+          "key": "D",
+          "text": "Cron 任务"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查部署与运维相关基础知识。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_038",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "接口分页最常见的收益是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "完全避免鉴权"
+        },
+        {
+          "key": "B",
+          "text": "减少单次响应数据量"
+        },
+        {
+          "key": "C",
+          "text": "自动修复脏数据"
+        },
+        {
+          "key": "D",
+          "text": "防止所有并发问题"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_039",
+      "question_type": "choice",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "Python 中将可迭代对象逐个产出，常使用？",
+      "options": [
+        {
+          "key": "A",
+          "text": "decorator"
+        },
+        {
+          "key": "B",
+          "text": "generator"
+        },
+        {
+          "key": "C",
+          "text": "metaclass"
+        },
+        {
+          "key": "D",
+          "text": "socket"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Python基础相关基础知识。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_040",
+      "question_type": "choice",
+      "question_category": "缓存与消息队列",
+      "difficulty": "中级",
+      "stem": "Celery 的消息代理（broker）常用的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Redis 或 RabbitMQ"
+        },
+        {
+          "key": "B",
+          "text": "Nginx 或 Apache"
+        },
+        {
+          "key": "C",
+          "text": "SQLite 或 CSV"
+        },
+        {
+          "key": "D",
+          "text": "Jinja2 或 Mako"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查缓存与消息队列相关基础知识。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_041",
+      "question_type": "choice",
+      "question_category": "异步与并发",
+      "difficulty": "中级",
+      "stem": "对于耗时 CPU 密集任务，较常见的优化策略是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "全部改成 time.sleep"
+        },
+        {
+          "key": "B",
+          "text": "多进程或下沉到专门服务"
+        },
+        {
+          "key": "C",
+          "text": "全部放到前端"
+        },
+        {
+          "key": "D",
+          "text": "只加日志"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查异步与并发相关基础知识。",
+      "knowledge_points": [
+        "异步与并发",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_042",
+      "question_type": "choice",
+      "question_category": "Django",
+      "difficulty": "初级",
+      "stem": "Django 中用于定义数据库模型字段的 CharField，必须显式传入的常见参数是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "max_length"
+        },
+        {
+          "key": "B",
+          "text": "ttl"
+        },
+        {
+          "key": "C",
+          "text": "scale"
+        },
+        {
+          "key": "D",
+          "text": "alias"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查Django相关基础知识。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_043",
+      "question_type": "choice",
+      "question_category": "FastAPI",
+      "difficulty": "初级",
+      "stem": "FastAPI 中定义请求体模型常使用？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pydantic 模型"
+        },
+        {
+          "key": "B",
+          "text": "jinja2.Template"
+        },
+        {
+          "key": "C",
+          "text": "pytest fixture"
+        },
+        {
+          "key": "D",
+          "text": "logging.Handler"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查FastAPI相关基础知识。",
+      "knowledge_points": [
+        "FastAPI",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_044",
+      "question_type": "choice",
+      "question_category": "Flask",
+      "difficulty": "初级",
+      "stem": "Flask 中蓝图 Blueprint 的主要作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "数据库自动分片"
+        },
+        {
+          "key": "B",
+          "text": "组织和拆分路由模块"
+        },
+        {
+          "key": "C",
+          "text": "强制异步执行"
+        },
+        {
+          "key": "D",
+          "text": "自动部署"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Flask相关基础知识。",
+      "knowledge_points": [
+        "Flask",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_045",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "HTTP 中通常表示“未授权/未认证”的状态码是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "200"
+        },
+        {
+          "key": "B",
+          "text": "401"
+        },
+        {
+          "key": "C",
+          "text": "409"
+        },
+        {
+          "key": "D",
+          "text": "502"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_046",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "HTTP 中通常表示“禁止访问/权限不足”的状态码是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "201"
+        },
+        {
+          "key": "B",
+          "text": "302"
+        },
+        {
+          "key": "C",
+          "text": "403"
+        },
+        {
+          "key": "D",
+          "text": "418"
+        }
+      ],
+      "answer": "C",
+      "analysis": "正确答案是 C。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 C",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_047",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "初级",
+      "stem": "在接口设计中，PUT 更常用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "部分更新"
+        },
+        {
+          "key": "B",
+          "text": "整体替换资源"
+        },
+        {
+          "key": "C",
+          "text": "仅查询资源"
+        },
+        {
+          "key": "D",
+          "text": "下载静态资源"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_048",
+      "question_type": "choice",
+      "question_category": "综合",
+      "difficulty": "初级",
+      "stem": "PATCH 更常用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "创建数据库"
+        },
+        {
+          "key": "B",
+          "text": "部分更新资源"
+        },
+        {
+          "key": "C",
+          "text": "删除服务器"
+        },
+        {
+          "key": "D",
+          "text": "创建线程"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查综合相关基础知识。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_049",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "下列哪项更适合作为 API 版本控制路径？",
+      "options": [
+        {
+          "key": "A",
+          "text": "/newest"
+        },
+        {
+          "key": "B",
+          "text": "/v1/users"
+        },
+        {
+          "key": "C",
+          "text": "/users/latest-forever"
+        },
+        {
+          "key": "D",
+          "text": "/users-final"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_050",
+      "question_type": "choice",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "Python 中 with 语句主要用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "定义类"
+        },
+        {
+          "key": "B",
+          "text": "上下文管理与资源释放"
+        },
+        {
+          "key": "C",
+          "text": "声明线程池"
+        },
+        {
+          "key": "D",
+          "text": "创建 SQL 索引"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Python基础相关基础知识。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_051",
+      "question_type": "choice",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "在数据库事务中，commit 表示？",
+      "options": [
+        {
+          "key": "A",
+          "text": "回滚事务"
+        },
+        {
+          "key": "B",
+          "text": "提交事务"
+        },
+        {
+          "key": "C",
+          "text": "关闭连接"
+        },
+        {
+          "key": "D",
+          "text": "锁表"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查数据库相关基础知识。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_052",
+      "question_type": "choice",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "数据库事务中的 rollback 表示？",
+      "options": [
+        {
+          "key": "A",
+          "text": "提交变更"
+        },
+        {
+          "key": "B",
+          "text": "创建索引"
+        },
+        {
+          "key": "C",
+          "text": "撤销未提交变更"
+        },
+        {
+          "key": "D",
+          "text": "复制表"
+        }
+      ],
+      "answer": "C",
+      "analysis": "正确答案是 C。该题考查数据库相关基础知识。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 C",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_053",
+      "question_type": "choice",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "为了避免 N+1 查询问题，常见做法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "增加 print"
+        },
+        {
+          "key": "B",
+          "text": "预加载关联数据"
+        },
+        {
+          "key": "C",
+          "text": "关闭 ORM"
+        },
+        {
+          "key": "D",
+          "text": "改用 TXT 文件"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查综合相关基础知识。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_054",
+      "question_type": "choice",
+      "question_category": "Django",
+      "difficulty": "中级",
+      "stem": "Django ORM 中 select_related 常用于优化？",
+      "options": [
+        {
+          "key": "A",
+          "text": "一对一/外键关联查询"
+        },
+        {
+          "key": "B",
+          "text": "静态文件压缩"
+        },
+        {
+          "key": "C",
+          "text": "跨域请求"
+        },
+        {
+          "key": "D",
+          "text": "日志分级"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查Django相关基础知识。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_055",
+      "question_type": "choice",
+      "question_category": "Django",
+      "difficulty": "中级",
+      "stem": "prefetch_related 更适合优化？",
+      "options": [
+        {
+          "key": "A",
+          "text": "多对多或反向关系查询"
+        },
+        {
+          "key": "B",
+          "text": "HTTP 重定向"
+        },
+        {
+          "key": "C",
+          "text": "Gunicorn worker 数"
+        },
+        {
+          "key": "D",
+          "text": "JWT 签名"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查Django相关基础知识。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_056",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "在 Web 安全中，CSRF 指的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "跨站请求伪造"
+        },
+        {
+          "key": "B",
+          "text": "跨站脚本攻击"
+        },
+        {
+          "key": "C",
+          "text": "数据库死锁"
+        },
+        {
+          "key": "D",
+          "text": "缓存击穿"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_057",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "XSS 指的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "服务器断电"
+        },
+        {
+          "key": "B",
+          "text": "跨站脚本攻击"
+        },
+        {
+          "key": "C",
+          "text": "异步消息队列"
+        },
+        {
+          "key": "D",
+          "text": "对象关系映射"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_058",
+      "question_type": "choice",
+      "question_category": "安全",
+      "difficulty": "中级",
+      "stem": "为防止暴力破解登录，常见策略不包括？",
+      "options": [
+        {
+          "key": "A",
+          "text": "限流"
+        },
+        {
+          "key": "B",
+          "text": "验证码"
+        },
+        {
+          "key": "C",
+          "text": "登录失败锁定"
+        },
+        {
+          "key": "D",
+          "text": "明文回显密码"
+        }
+      ],
+      "answer": "D",
+      "analysis": "正确答案是 D。该题考查安全相关基础知识。",
+      "knowledge_points": [
+        "安全",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 D",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_059",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "初级",
+      "stem": "JWT 放在前端存储时，相比 localStorage，更稳妥的某些场景是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "明文 TXT"
+        },
+        {
+          "key": "B",
+          "text": "HttpOnly Cookie"
+        },
+        {
+          "key": "C",
+          "text": "URL 参数永久保存"
+        },
+        {
+          "key": "D",
+          "text": "HTML 注释"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_060",
+      "question_type": "choice",
+      "question_category": "部署与运维",
+      "difficulty": "中级",
+      "stem": "在微服务或分布式系统中，链路追踪主要用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "生成 SQL 表结构"
+        },
+        {
+          "key": "B",
+          "text": "跟踪请求跨服务流转"
+        },
+        {
+          "key": "C",
+          "text": "替代单元测试"
+        },
+        {
+          "key": "D",
+          "text": "压缩图片"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查部署与运维相关基础知识。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_061",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "API 网关最不可能承担的职责是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "统一鉴权"
+        },
+        {
+          "key": "B",
+          "text": "限流"
+        },
+        {
+          "key": "C",
+          "text": "路由转发"
+        },
+        {
+          "key": "D",
+          "text": "直接替代业务数据库设计"
+        }
+      ],
+      "answer": "D",
+      "analysis": "正确答案是 D。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 D",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_062",
+      "question_type": "choice",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "Python 中 __name__ == \"__main__\" 常用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "判断是否作为主程序入口执行"
+        },
+        {
+          "key": "B",
+          "text": "连接 Redis"
+        },
+        {
+          "key": "C",
+          "text": "创建 ORM 模型"
+        },
+        {
+          "key": "D",
+          "text": "声明 HTTP 方法"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查Python基础相关基础知识。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_063",
+      "question_type": "choice",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "requirements.txt 通常用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "记录依赖包列表"
+        },
+        {
+          "key": "B",
+          "text": "保存数据库数据"
+        },
+        {
+          "key": "C",
+          "text": "定义 nginx 规则"
+        },
+        {
+          "key": "D",
+          "text": "编写 HTML"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查综合相关基础知识。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_064",
+      "question_type": "choice",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "pip install -r requirements.txt 的作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "卸载所有依赖"
+        },
+        {
+          "key": "B",
+          "text": "根据文件批量安装依赖"
+        },
+        {
+          "key": "C",
+          "text": "升级 Python 版本"
+        },
+        {
+          "key": "D",
+          "text": "启动项目"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查综合相关基础知识。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_065",
+      "question_type": "choice",
+      "question_category": "部署与运维",
+      "difficulty": "中级",
+      "stem": "在生产日志中加入 request_id 的主要目的之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "减少内存占用"
+        },
+        {
+          "key": "B",
+          "text": "便于请求追踪"
+        },
+        {
+          "key": "C",
+          "text": "替代鉴权"
+        },
+        {
+          "key": "D",
+          "text": "让 SQL 更快"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查部署与运维相关基础知识。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_066",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "对于上传文件接口，更合理的校验通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只看文件名后缀"
+        },
+        {
+          "key": "B",
+          "text": "校验大小、类型和安全策略"
+        },
+        {
+          "key": "C",
+          "text": "一律不限制"
+        },
+        {
+          "key": "D",
+          "text": "保存为可执行脚本"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_067",
+      "question_type": "choice",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "Python 中 deepcopy 相比 copy 的区别是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "更适合浅拷贝"
+        },
+        {
+          "key": "B",
+          "text": "会递归复制嵌套对象"
+        },
+        {
+          "key": "C",
+          "text": "只能复制列表"
+        },
+        {
+          "key": "D",
+          "text": "不能复制字典"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Python基础相关基础知识。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_068",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "后端接口中 429 状态码通常表示？",
+      "options": [
+        {
+          "key": "A",
+          "text": "请求过多/被限流"
+        },
+        {
+          "key": "B",
+          "text": "资源永久删除"
+        },
+        {
+          "key": "C",
+          "text": "参数校验成功"
+        },
+        {
+          "key": "D",
+          "text": "证书已更新"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_069",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "初级",
+      "stem": "实现接口限流时，Redis 常见用法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "保存 HTML 模板"
+        },
+        {
+          "key": "B",
+          "text": "计数器和过期时间"
+        },
+        {
+          "key": "C",
+          "text": "运行 ORM"
+        },
+        {
+          "key": "D",
+          "text": "管理虚拟环境"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_070",
+      "question_type": "choice",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "数据库连接池的主要作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "代替数据库备份"
+        },
+        {
+          "key": "B",
+          "text": "复用连接、降低建立连接成本"
+        },
+        {
+          "key": "C",
+          "text": "阻止任何并发"
+        },
+        {
+          "key": "D",
+          "text": "自动修复 SQL 注入"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查数据库相关基础知识。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_071",
+      "question_type": "choice",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "在 Python 后端中，序列化的常见目的之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把对象转成可传输或存储的数据格式"
+        },
+        {
+          "key": "B",
+          "text": "删除所有异常"
+        },
+        {
+          "key": "C",
+          "text": "关闭 TCP 连接"
+        },
+        {
+          "key": "D",
+          "text": "替代 ORM"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查Python基础相关基础知识。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_072",
+      "question_type": "choice",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "pickle 适合的典型场景是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "与不受信任外部数据交换"
+        },
+        {
+          "key": "B",
+          "text": "Python 内部对象持久化/临时缓存"
+        },
+        {
+          "key": "C",
+          "text": "公开 API 标准响应"
+        },
+        {
+          "key": "D",
+          "text": "浏览器跨域认证"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查综合相关基础知识。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_073",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "公开 API 返回结构更常见的格式是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "pickle bytes"
+        },
+        {
+          "key": "B",
+          "text": "JSON"
+        },
+        {
+          "key": "C",
+          "text": "pyc"
+        },
+        {
+          "key": "D",
+          "text": "ini"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_074",
+      "question_type": "choice",
+      "question_category": "FastAPI",
+      "difficulty": "初级",
+      "stem": "在 FastAPI 中，依赖注入常使用？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Depends"
+        },
+        {
+          "key": "B",
+          "text": "InjectNow"
+        },
+        {
+          "key": "C",
+          "text": "ServiceMap"
+        },
+        {
+          "key": "D",
+          "text": "BindVar"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查FastAPI相关基础知识。",
+      "knowledge_points": [
+        "FastAPI",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_075",
+      "question_type": "choice",
+      "question_category": "Django",
+      "difficulty": "初级",
+      "stem": "Django 中中间件（middleware）的主要用途之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在请求/响应处理链中统一处理逻辑"
+        },
+        {
+          "key": "B",
+          "text": "替代数据库"
+        },
+        {
+          "key": "C",
+          "text": "直接编译前端资源"
+        },
+        {
+          "key": "D",
+          "text": "创建 Linux 用户"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查Django相关基础知识。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_076",
+      "question_type": "choice",
+      "question_category": "Flask",
+      "difficulty": "初级",
+      "stem": "Flask 中 before_request 常用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "请求前统一处理逻辑"
+        },
+        {
+          "key": "B",
+          "text": "删除数据库"
+        },
+        {
+          "key": "C",
+          "text": "启动 Celery worker"
+        },
+        {
+          "key": "D",
+          "text": "编写 Dockerfile"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查Flask相关基础知识。",
+      "knowledge_points": [
+        "Flask",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_077",
+      "question_type": "choice",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "Python typing.Optional[int] 表示？",
+      "options": [
+        {
+          "key": "A",
+          "text": "必须是 int 且非空"
+        },
+        {
+          "key": "B",
+          "text": "只能是 None"
+        },
+        {
+          "key": "C",
+          "text": "可以是 int 或 None"
+        },
+        {
+          "key": "D",
+          "text": "可以是任意类型"
+        }
+      ],
+      "answer": "C",
+      "analysis": "正确答案是 C。该题考查Python基础相关基础知识。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 C",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_078",
+      "question_type": "choice",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "dataclass 的主要收益之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "自动生成常见方法，减少样板代码"
+        },
+        {
+          "key": "B",
+          "text": "自动部署到云服务器"
+        },
+        {
+          "key": "C",
+          "text": "自动分库分表"
+        },
+        {
+          "key": "D",
+          "text": "自动生成 nginx 配置"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查Python基础相关基础知识。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_079",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "在接口测试中，最适合验证边界值的做法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只测正常值"
+        },
+        {
+          "key": "B",
+          "text": "覆盖空值、最大最小值、非法值"
+        },
+        {
+          "key": "C",
+          "text": "完全不校验返回码"
+        },
+        {
+          "key": "D",
+          "text": "只看日志颜色"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_080",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "幂等删除接口重复调用时，理想结果通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "第二次必报 500"
+        },
+        {
+          "key": "B",
+          "text": "系统状态保持一致"
+        },
+        {
+          "key": "C",
+          "text": "数据库重建"
+        },
+        {
+          "key": "D",
+          "text": "缓存全部清空"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_081",
+      "question_type": "choice",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "下列哪种做法更利于配置管理？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把密钥写死在代码里"
+        },
+        {
+          "key": "B",
+          "text": "通过环境变量注入配置"
+        },
+        {
+          "key": "C",
+          "text": "直接发到群里"
+        },
+        {
+          "key": "D",
+          "text": "写进前端 JS"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查综合相关基础知识。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_082",
+      "question_type": "choice",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "12-Factor App 倡导配置应？",
+      "options": [
+        {
+          "key": "A",
+          "text": "硬编码在源码"
+        },
+        {
+          "key": "B",
+          "text": "存放于环境中"
+        },
+        {
+          "key": "C",
+          "text": "只写数据库"
+        },
+        {
+          "key": "D",
+          "text": "只保存在本地 IDE"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查综合相关基础知识。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_083",
+      "question_type": "choice",
+      "question_category": "部署与运维",
+      "difficulty": "初级",
+      "stem": "Docker Compose 更适合？",
+      "options": [
+        {
+          "key": "A",
+          "text": "本地或测试环境编排多个服务"
+        },
+        {
+          "key": "B",
+          "text": "替代 Python 语法"
+        },
+        {
+          "key": "C",
+          "text": "生成 JWT"
+        },
+        {
+          "key": "D",
+          "text": "编写 ORM 模型"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查部署与运维相关基础知识。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_084",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "健康检查接口常见路径设计是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "/health 或 /ping"
+        },
+        {
+          "key": "B",
+          "text": "/delete-all"
+        },
+        {
+          "key": "C",
+          "text": "/final-endpoint"
+        },
+        {
+          "key": "D",
+          "text": "/db-drop"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_085",
+      "question_type": "choice",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "熔断与降级机制主要用于提升？",
+      "options": [
+        {
+          "key": "A",
+          "text": "前端像素密度"
+        },
+        {
+          "key": "B",
+          "text": "系统容错与稳定性"
+        },
+        {
+          "key": "C",
+          "text": "Python 语法兼容性"
+        },
+        {
+          "key": "D",
+          "text": "SQL 关键字数量"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查综合相关基础知识。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_086",
+      "question_type": "choice",
+      "question_category": "缓存与消息队列",
+      "difficulty": "中级",
+      "stem": "消息队列削峰填谷的核心价值是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "永久替代数据库"
+        },
+        {
+          "key": "B",
+          "text": "平滑流量、异步解耦"
+        },
+        {
+          "key": "C",
+          "text": "让 GET 变成 POST"
+        },
+        {
+          "key": "D",
+          "text": "减少代码缩进"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查缓存与消息队列相关基础知识。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_087",
+      "question_type": "choice",
+      "question_category": "缓存与消息队列",
+      "difficulty": "中级",
+      "stem": "关于缓存一致性，下列说法更合理的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "只更新缓存从不更新数据库"
+        },
+        {
+          "key": "B",
+          "text": "需要考虑先后顺序与失效策略"
+        },
+        {
+          "key": "C",
+          "text": "缓存永不过期最好"
+        },
+        {
+          "key": "D",
+          "text": "缓存一定比数据库新"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查缓存与消息队列相关基础知识。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_088",
+      "question_type": "choice",
+      "question_category": "缓存与消息队列",
+      "difficulty": "初级",
+      "stem": "在 Redis 中设置键过期时间通常用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "控制临时数据生命周期"
+        },
+        {
+          "key": "B",
+          "text": "提高 Python 版本"
+        },
+        {
+          "key": "C",
+          "text": "声明 ORM 关系"
+        },
+        {
+          "key": "D",
+          "text": "生成 OpenAPI"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查缓存与消息队列相关基础知识。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_089",
+      "question_type": "choice",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "面向对象设计中，单一职责原则强调？",
+      "options": [
+        {
+          "key": "A",
+          "text": "一个类承担尽量多职责"
+        },
+        {
+          "key": "B",
+          "text": "一个类应只有单一变化原因"
+        },
+        {
+          "key": "C",
+          "text": "所有类都必须继承 BaseModel"
+        },
+        {
+          "key": "D",
+          "text": "所有函数都写在 views.py"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查综合相关基础知识。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_090",
+      "question_type": "choice",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "依赖倒置原则强调高层模块应？",
+      "options": [
+        {
+          "key": "A",
+          "text": "依赖具体实现"
+        },
+        {
+          "key": "B",
+          "text": "依赖抽象"
+        },
+        {
+          "key": "C",
+          "text": "依赖全局变量"
+        },
+        {
+          "key": "D",
+          "text": "依赖硬编码配置"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查综合相关基础知识。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_091",
+      "question_type": "choice",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "在 SQLAlchemy 2.x 风格中，通常使用哪个对象发起 ORM 查询？",
+      "options": [
+        {
+          "key": "A",
+          "text": "Engine 直接取字段"
+        },
+        {
+          "key": "B",
+          "text": "Session"
+        },
+        {
+          "key": "C",
+          "text": "BaseModel"
+        },
+        {
+          "key": "D",
+          "text": "Inspector"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查数据库相关基础知识。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_092",
+      "question_type": "choice",
+      "question_category": "Django",
+      "difficulty": "初级",
+      "stem": "Django 中 makemigrations 的作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "真正执行 SQL 迁移"
+        },
+        {
+          "key": "B",
+          "text": "生成迁移文件"
+        },
+        {
+          "key": "C",
+          "text": "回滚数据库"
+        },
+        {
+          "key": "D",
+          "text": "启动开发服务器"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Django相关基础知识。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_093",
+      "question_type": "choice",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "处理重复提交订单时，较常见的后端防护是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "忽略任何校验"
+        },
+        {
+          "key": "B",
+          "text": "幂等键/唯一约束"
+        },
+        {
+          "key": "C",
+          "text": "仅靠前端按钮变灰"
+        },
+        {
+          "key": "D",
+          "text": "把数据库改成 TXT"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查综合相关基础知识。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_094",
+      "question_type": "choice",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "对于高并发读多写少场景，优先考虑的优化之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "禁用缓存"
+        },
+        {
+          "key": "B",
+          "text": "合理使用缓存"
+        },
+        {
+          "key": "C",
+          "text": "删掉索引"
+        },
+        {
+          "key": "D",
+          "text": "关闭连接池"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查综合相关基础知识。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_095",
+      "question_type": "choice",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "在 Python 中，finally 代码块通常用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "定义接口文档"
+        },
+        {
+          "key": "B",
+          "text": "无论是否异常都执行的收尾逻辑"
+        },
+        {
+          "key": "C",
+          "text": "声明异步任务"
+        },
+        {
+          "key": "D",
+          "text": "导出 Docker 镜像"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Python基础相关基础知识。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_096",
+      "question_type": "choice",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "使用 Alembic 的典型场景是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "FastAPI/SQLAlchemy 项目的数据库迁移"
+        },
+        {
+          "key": "B",
+          "text": "Django Admin 配置"
+        },
+        {
+          "key": "C",
+          "text": "Nginx 静态分发"
+        },
+        {
+          "key": "D",
+          "text": "Redis 发布订阅"
+        }
+      ],
+      "answer": "A",
+      "analysis": "正确答案是 A。该题考查数据库相关基础知识。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 A",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_097",
+      "question_type": "choice",
+      "question_category": "部署与运维",
+      "difficulty": "中级",
+      "stem": "后端服务做灰度发布的目的之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "一次性影响全部用户"
+        },
+        {
+          "key": "B",
+          "text": "降低上线风险"
+        },
+        {
+          "key": "C",
+          "text": "禁止日志记录"
+        },
+        {
+          "key": "D",
+          "text": "替代自动化测试"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查部署与运维相关基础知识。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_098",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "在 OAuth2 中，access token 一般用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "表示数据库主键"
+        },
+        {
+          "key": "B",
+          "text": "访问受保护资源"
+        },
+        {
+          "key": "C",
+          "text": "生成 Python 虚拟环境"
+        },
+        {
+          "key": "D",
+          "text": "替代 HTTPS"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_099",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "HTTPS 相对 HTTP 的主要增益之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "减少所有延迟到 0"
+        },
+        {
+          "key": "B",
+          "text": "提供加密传输与完整性保护"
+        },
+        {
+          "key": "C",
+          "text": "自动修复业务 Bug"
+        },
+        {
+          "key": "D",
+          "text": "自动完成鉴权"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_choice_100",
+      "question_type": "choice",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "下列哪项更适合作为后端接口的统一错误响应实践？",
+      "options": [
+        {
+          "key": "A",
+          "text": "错误格式完全随机"
+        },
+        {
+          "key": "B",
+          "text": "约定统一 code/message/data 结构"
+        },
+        {
+          "key": "C",
+          "text": "只返回 200"
+        },
+        {
+          "key": "D",
+          "text": "只记录不返回"
+        }
+      ],
+      "answer": "B",
+      "analysis": "正确答案是 B。该题考查Web基础相关基础知识。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "识别正确选项 B",
+        "能说明选择依据"
+      ],
+      "follow_up": [
+        "请解释你为什么选择这个答案，并说明相关知识点。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_001",
+      "question_type": "judge",
+      "question_category": "异步与并发",
+      "difficulty": "中级",
+      "stem": "Python 的 async/await 语法可以直接提升所有 CPU 密集型任务的执行速度。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查异步与并发相关概念辨析。",
+      "knowledge_points": [
+        "异步与并发",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_002",
+      "question_type": "judge",
+      "question_category": "Flask",
+      "difficulty": "初级",
+      "stem": "Flask 属于轻量级 Web 框架。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Flask相关概念辨析。",
+      "knowledge_points": [
+        "Flask",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_003",
+      "question_type": "judge",
+      "question_category": "Django",
+      "difficulty": "初级",
+      "stem": "Django 自带 ORM。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Django相关概念辨析。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_004",
+      "question_type": "judge",
+      "question_category": "FastAPI",
+      "difficulty": "初级",
+      "stem": "FastAPI 可以基于类型注解进行参数校验。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查FastAPI相关概念辨析。",
+      "knowledge_points": [
+        "FastAPI",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_005",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "初级",
+      "stem": "HTTP GET 请求通常用于修改服务器资源。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_006",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "初级",
+      "stem": "POST 常用于创建资源或提交处理。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_007",
+      "question_type": "judge",
+      "question_category": "缓存与消息队列",
+      "difficulty": "初级",
+      "stem": "Redis 只能做消息队列，不能做缓存。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查缓存与消息队列相关概念辨析。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_008",
+      "question_type": "judge",
+      "question_category": "缓存与消息队列",
+      "difficulty": "初级",
+      "stem": "Celery 可以配合 Redis 或 RabbitMQ 使用。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查缓存与消息队列相关概念辨析。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_009",
+      "question_type": "judge",
+      "question_category": "Django",
+      "difficulty": "初级",
+      "stem": "在生产环境中通常应开启 Django 的 DEBUG=True。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查Django相关概念辨析。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_010",
+      "question_type": "judge",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "SQL 注入防护的关键之一是参数化查询。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查数据库相关概念辨析。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_011",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "初级",
+      "stem": "JWT 的签名部分可以用于校验令牌是否被篡改。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_012",
+      "question_type": "judge",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "将密码明文保存到数据库是推荐做法。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查数据库相关概念辨析。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_013",
+      "question_type": "judge",
+      "question_category": "Python基础",
+      "difficulty": "初级",
+      "stem": "pytest 是 Python 常用测试框架之一。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Python基础相关概念辨析。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_014",
+      "question_type": "judge",
+      "question_category": "部署与运维",
+      "difficulty": "中级",
+      "stem": "Gunicorn 通常直接作为浏览器端 JavaScript 运行时。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查部署与运维相关概念辨析。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_015",
+      "question_type": "judge",
+      "question_category": "FastAPI",
+      "difficulty": "中级",
+      "stem": "Uvicorn 常用于运行 ASGI 应用。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查FastAPI相关概念辨析。",
+      "knowledge_points": [
+        "FastAPI",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_016",
+      "question_type": "judge",
+      "question_category": "部署与运维",
+      "difficulty": "初级",
+      "stem": "Nginx 常被用作反向代理。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查部署与运维相关概念辨析。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_017",
+      "question_type": "judge",
+      "question_category": "部署与运维",
+      "difficulty": "初级",
+      "stem": "Dockerfile 用于描述镜像构建过程。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查部署与运维相关概念辨析。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_018",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "requirements.txt 常用于记录项目依赖。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_019",
+      "question_type": "judge",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "Python 的 with 语句有助于正确释放资源。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Python基础相关概念辨析。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_020",
+      "question_type": "judge",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "rollback 表示提交事务。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查数据库相关概念辨析。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_021",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "HTTP 404 表示资源未找到。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_022",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "HTTP 500 表示客户端参数一定错误。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_023",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "HTTP 401 常与未认证有关。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_024",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "HTTP 403 常与权限不足有关。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_025",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "初级",
+      "stem": "PATCH 一般用于部分更新资源。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_026",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "初级",
+      "stem": "PUT 一般用于整体替换资源。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_027",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "CORS 是一种数据库索引优化技术。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_028",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "CSRF 指跨站请求伪造。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_029",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "XSS 指跨站脚本攻击。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_030",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "HttpOnly Cookie 可以降低某些场景下的脚本读取风险。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_031",
+      "question_type": "judge",
+      "question_category": "异步与并发",
+      "difficulty": "中级",
+      "stem": "事件循环会被 time.sleep() 阻塞。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查异步与并发相关概念辨析。",
+      "knowledge_points": [
+        "异步与并发",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_032",
+      "question_type": "judge",
+      "question_category": "异步与并发",
+      "difficulty": "中级",
+      "stem": "await asyncio.sleep() 不会阻塞整个事件循环。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查异步与并发相关概念辨析。",
+      "knowledge_points": [
+        "异步与并发",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_033",
+      "question_type": "judge",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "数据库连接池的目的是减少建立连接的开销。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查数据库相关概念辨析。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_034",
+      "question_type": "judge",
+      "question_category": "Django",
+      "difficulty": "中级",
+      "stem": "select_related 主要用于优化关联查询。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Django相关概念辨析。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_035",
+      "question_type": "judge",
+      "question_category": "Django",
+      "difficulty": "中级",
+      "stem": "prefetch_related 更适合多对多或反向关系。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Django相关概念辨析。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_036",
+      "question_type": "judge",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "缓存一定比数据库中的数据更新得更及时。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查数据库相关概念辨析。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_037",
+      "question_type": "judge",
+      "question_category": "缓存与消息队列",
+      "difficulty": "中级",
+      "stem": "为验证码设置过期时间是一种常见做法。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查缓存与消息队列相关概念辨析。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_038",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "幂等接口多次调用后系统状态应尽量一致。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_039",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "接口日志中记录明文密码是安全的。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_040",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "环境变量是一种常见的配置注入方式。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_041",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "12-Factor App 倡导把配置与代码分离。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_042",
+      "question_type": "judge",
+      "question_category": "FastAPI",
+      "difficulty": "初级",
+      "stem": "FastAPI 自动文档通常基于 OpenAPI。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查FastAPI相关概念辨析。",
+      "knowledge_points": [
+        "FastAPI",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_043",
+      "question_type": "judge",
+      "question_category": "Django",
+      "difficulty": "初级",
+      "stem": "Django REST framework 常用于构建 API。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Django相关概念辨析。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_044",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "序列化的常见目的之一是便于传输和存储。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_045",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "pickle 适合直接反序列化任何不可信来源的数据。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_046",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "初级",
+      "stem": "JSON 是公开接口中常见的响应格式。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_047",
+      "question_type": "judge",
+      "question_category": "Flask",
+      "difficulty": "初级",
+      "stem": "Blueprint 可帮助 Flask 项目组织路由模块。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Flask相关概念辨析。",
+      "knowledge_points": [
+        "Flask",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_048",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "中间件可在请求和响应流程中插入统一逻辑。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_049",
+      "question_type": "judge",
+      "question_category": "FastAPI",
+      "difficulty": "初级",
+      "stem": "依赖注入在 FastAPI 中是常见机制。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查FastAPI相关概念辨析。",
+      "knowledge_points": [
+        "FastAPI",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_050",
+      "question_type": "judge",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "typing.Optional[str] 表示只能为 None。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查Python基础相关概念辨析。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_051",
+      "question_type": "judge",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "dataclass 能减少一些样板代码。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Python基础相关概念辨析。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_052",
+      "question_type": "judge",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "pre-commit 可用于提交前执行代码检查。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查数据库相关概念辨析。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_053",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "429 状态码通常与限流有关。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_054",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "API 版本号通常不应该完全依赖注释说明而不体现在接口设计中。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_055",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "只做前端参数校验而不做服务端校验通常是不够的。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_056",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "HTTPS 提供了加密传输能力。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_057",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "access token 一般用于访问受保护资源。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_058",
+      "question_type": "judge",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "Alembic 常用于 SQLAlchemy 项目的迁移管理。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查数据库相关概念辨析。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_059",
+      "question_type": "judge",
+      "question_category": "Django",
+      "difficulty": "中级",
+      "stem": "makemigrations 会直接执行数据库 SQL 并完成全部迁移。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查Django相关概念辨析。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_060",
+      "question_type": "judge",
+      "question_category": "Django",
+      "difficulty": "中级",
+      "stem": "migrate 会应用迁移到数据库。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Django相关概念辨析。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_061",
+      "question_type": "judge",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "数据库唯一约束可用于辅助防止重复数据。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查数据库相关概念辨析。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_062",
+      "question_type": "judge",
+      "question_category": "缓存与消息队列",
+      "difficulty": "中级",
+      "stem": "消息队列可以帮助系统削峰填谷。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查缓存与消息队列相关概念辨析。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_063",
+      "question_type": "judge",
+      "question_category": "缓存与消息队列",
+      "difficulty": "中级",
+      "stem": "Celery Beat 常用于定时任务调度。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查缓存与消息队列相关概念辨析。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_064",
+      "question_type": "judge",
+      "question_category": "缓存与消息队列",
+      "difficulty": "中级",
+      "stem": "使用缓存时不需要考虑一致性问题。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查缓存与消息队列相关概念辨析。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_065",
+      "question_type": "judge",
+      "question_category": "缓存与消息队列",
+      "difficulty": "初级",
+      "stem": "Redis 键可以设置 TTL。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查缓存与消息队列相关概念辨析。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_066",
+      "question_type": "judge",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "Python 生成器适合按需产出数据。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Python基础相关概念辨析。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_067",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "finally 中的代码通常会在收尾时执行。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_068",
+      "question_type": "judge",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "except Exception: 可以捕获多数常见运行时异常。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Python基础相关概念辨析。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_069",
+      "question_type": "judge",
+      "question_category": "异步与并发",
+      "difficulty": "中级",
+      "stem": "GIL 对 CPU 密集型多线程程序可能有限制。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查异步与并发相关概念辨析。",
+      "knowledge_points": [
+        "异步与并发",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_070",
+      "question_type": "judge",
+      "question_category": "异步与并发",
+      "difficulty": "中级",
+      "stem": "多进程是绕过 GIL 影响的一种常见方式。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查异步与并发相关概念辨析。",
+      "knowledge_points": [
+        "异步与并发",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_071",
+      "question_type": "judge",
+      "question_category": "部署与运维",
+      "difficulty": "初级",
+      "stem": "Nginx 常用于直接编写 Python 业务逻辑。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查部署与运维相关概念辨析。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_072",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "健康检查接口可用于监测服务可用性。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_073",
+      "question_type": "judge",
+      "question_category": "部署与运维",
+      "difficulty": "中级",
+      "stem": "灰度发布有助于降低全量上线风险。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查部署与运维相关概念辨析。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_074",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "统一错误响应结构有助于前后端协作。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_075",
+      "question_type": "judge",
+      "question_category": "安全",
+      "difficulty": "中级",
+      "stem": "限流只能在前端实现，后端无法实现。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查安全相关概念辨析。",
+      "knowledge_points": [
+        "安全",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_076",
+      "question_type": "judge",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "数据库事务能够帮助保证一组操作的原子性。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查数据库相关概念辨析。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_077",
+      "question_type": "judge",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "commit 之后通常不能再通过 rollback 撤销已经提交的变更。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查数据库相关概念辨析。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_078",
+      "question_type": "judge",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "Python 的深拷贝会递归复制嵌套对象。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Python基础相关概念辨析。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_079",
+      "question_type": "judge",
+      "question_category": "部署与运维",
+      "difficulty": "中级",
+      "stem": "日志中增加 request_id 有利于排查问题。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查部署与运维相关概念辨析。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_080",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "文件上传接口通常需要校验文件大小和类型。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_081",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "RESTful 风格要求所有接口都只能返回 200。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_082",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "204 响应表示成功且通常无响应体。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_083",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "401 与 403 在语义上完全没有区别。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_084",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "初级",
+      "stem": "Session 与 JWT 都可以作为认证方案的一部分。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_085",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "幂等键常用于防止重复提交。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_086",
+      "question_type": "judge",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "对象关系映射的作用之一是降低手写 SQL 的频率。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查数据库相关概念辨析。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_087",
+      "question_type": "judge",
+      "question_category": "Django",
+      "difficulty": "中级",
+      "stem": "select_related 能优化某些外键查询，但不适用于所有性能问题。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Django相关概念辨析。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_088",
+      "question_type": "judge",
+      "question_category": "Django",
+      "difficulty": "中级",
+      "stem": "prefetch_related 的底层通常只会生成一条 SQL。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查Django相关概念辨析。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_089",
+      "question_type": "judge",
+      "question_category": "部署与运维",
+      "difficulty": "初级",
+      "stem": "在 Docker Compose 中可以同时编排多个容器服务。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查部署与运维相关概念辨析。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_090",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "反向代理可以帮助做统一入口和转发。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_091",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "只要上了 HTTPS，就不再需要鉴权。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_092",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "OAuth2 本身不是数据库。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_093",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "初级",
+      "stem": "JWT 一旦签发，在过期前通常很难像 Session 一样天然服务端即时失效。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_094",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "接口文档应尽量与实现保持一致。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_095",
+      "question_type": "judge",
+      "question_category": "Python基础",
+      "difficulty": "中级",
+      "stem": "单元测试应只覆盖 happy path，不需要异常路径。",
+      "answer": false,
+      "analysis": "本题答案为 错误。该题主要考查Python基础相关概念辨析。",
+      "knowledge_points": [
+        "Python基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 错误",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_096",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "边界值测试对后端接口质量有帮助。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_097",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "生产配置通常不应把密钥硬编码到仓库中。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_098",
+      "question_type": "judge",
+      "question_category": "缓存与消息队列",
+      "difficulty": "中级",
+      "stem": "缓存穿透、击穿、雪崩都是缓存设计中会关注的问题。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查缓存与消息队列相关概念辨析。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_099",
+      "question_type": "judge",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "请求追踪和监控对线上故障定位有帮助。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查Web基础相关概念辨析。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_judge_100",
+      "question_type": "judge",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "依赖倒置原则强调依赖抽象而不是具体实现。",
+      "answer": true,
+      "analysis": "本题答案为 正确。该题主要考查综合相关概念辨析。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "判断结论为 正确",
+        "能给出判断依据"
+      ],
+      "follow_up": [
+        "请说明你判断“对/错”的依据。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_001",
+      "question_type": "short_answer",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "简述 WSGI 与 ASGI 的主要区别，以及各自更适合的场景。",
+      "answer": "",
+      "analysis": "WSGI 面向同步请求；ASGI 支持异步、WebSocket、长连接；传统同步框架常配 WSGI，异步接口或实时通信更适合 ASGI。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "WSGI 面向同步请求",
+        "ASGI 支持异步、WebSocket、长连接",
+        "传统同步框架常配 WSGI,异步接口或实时通信更适合 ASGI"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_002",
+      "question_type": "short_answer",
+      "question_category": "FastAPI",
+      "difficulty": "高级",
+      "stem": "说明 Flask、Django、FastAPI 三个框架各自的特点与适用场景。",
+      "answer": "",
+      "analysis": "Flask 轻量灵活；Django 大而全、内置能力丰富；FastAPI 类型注解友好、异步与自动文档体验好。",
+      "knowledge_points": [
+        "FastAPI",
+        "Python后端"
+      ],
+      "reference_points": [
+        "Flask 轻量灵活",
+        "Django 大而全、内置能力丰富",
+        "FastAPI 类型注解友好、异步与自动文档体验好"
+      ],
+      "follow_up": [
+        "如果让你用 FastAPI 落地这个能力，你会怎样设计接口？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_003",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "什么是 RESTful API？请概括其核心设计思想。",
+      "answer": "",
+      "analysis": "资源导向、无状态、统一接口、使用 HTTP 语义和状态码。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "资源导向、无状态、统一接口、使用 HTTP 语义和状态码"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_004",
+      "question_type": "short_answer",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "简述 GET、POST、PUT、PATCH、DELETE 的常见语义差异。",
+      "answer": "",
+      "analysis": "GET 查、POST 建/提交、PUT 整体替换、PATCH 局部更新、DELETE 删除。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "GET 查、POST 建/提交、PUT 整体替换、PATCH 局部更新、DELETE 删除"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_005",
+      "question_type": "short_answer",
+      "question_category": "Django",
+      "difficulty": "中级",
+      "stem": "为什么生产环境中不应开启 Django 的 DEBUG=True？",
+      "answer": "",
+      "analysis": "会泄露堆栈与配置，增加攻击面，影响性能与安全。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "会泄露堆栈与配置,增加攻击面,影响性能与安全"
+      ],
+      "follow_up": [
+        "如果放到 Django 项目里，你会如何组织模型和视图？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_006",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "什么是幂等性？为什么支付、下单等接口尤其需要关注幂等性？",
+      "answer": "",
+      "analysis": "多次相同请求结果一致；防重复支付、重复下单、重试引发脏数据。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "多次相同请求结果一致",
+        "防重复支付、重复下单、重试引发脏数据"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_007",
+      "question_type": "short_answer",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "请说明 SQL 注入的风险与至少两种防护方式。",
+      "answer": "",
+      "analysis": "风险是恶意拼接 SQL；防护包括参数化查询、ORM、最小权限、输入校验。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "风险是恶意拼接 SQL",
+        "防护包括参数化查询、ORM、最小权限、输入校验"
+      ],
+      "follow_up": [
+        "如果线上相关 SQL 很慢，你会如何排查？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_008",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "什么是 JWT？它有哪些优点和局限？",
+      "answer": "",
+      "analysis": "JWT 是签名令牌；优点是无状态、跨服务方便；局限是服务端即时失效困难、令牌泄露风险需控制。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "JWT 是签名令牌",
+        "优点是无状态、跨服务方便",
+        "局限是服务端即时失效困难、令牌泄露风险需控制"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_009",
+      "question_type": "short_answer",
+      "question_category": "安全",
+      "difficulty": "中级",
+      "stem": "为什么密码存储应使用哈希加盐，而不是明文或可逆加密？",
+      "answer": "",
+      "analysis": "哈希加盐可降低撞库和彩虹表风险；明文和可逆加密都不安全。",
+      "knowledge_points": [
+        "安全",
+        "Python后端"
+      ],
+      "reference_points": [
+        "哈希加盐可降低撞库和彩虹表风险",
+        "明文和可逆加密都不安全"
+      ],
+      "follow_up": [
+        "你在真实项目中会如何把这类安全风险降到最低？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_010",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "请简述 Session 认证与 JWT 认证的主要差异。",
+      "answer": "",
+      "analysis": "Session 依赖服务端状态；JWT 通常服务端无状态；撤销、扩展性、存储位置等不同。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "Session 依赖服务端状态",
+        "JWT 通常服务端无状态",
+        "撤销、扩展性、存储位置等不同"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_011",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "什么是 CORS？后端通常如何处理跨域问题？",
+      "answer": "",
+      "analysis": "CORS 是浏览器跨域机制；后端通过响应头声明允许来源、方法、头部等。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "CORS 是浏览器跨域机制",
+        "后端通过响应头声明允许来源、方法、头部等"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_012",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "简述 CSRF 攻击的原理及常见防护手段。",
+      "answer": "",
+      "analysis": "诱导已登录用户发起请求；防护包括 CSRF Token、SameSite Cookie、校验来源。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "诱导已登录用户发起请求",
+        "防护包括 CSRF Token、SameSite Cookie、校验来源"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_013",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "简述 XSS 攻击的常见类型及防护思路。",
+      "answer": "",
+      "analysis": "反射型、存储型、DOM 型；防护包括转义、白名单、CSP、避免直接拼接 HTML。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "反射型、存储型、DOM 型",
+        "防护包括转义、白名单、CSP、避免直接拼接 HTML"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_014",
+      "question_type": "short_answer",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "什么是数据库事务？commit 与 rollback 各表示什么？",
+      "answer": "",
+      "analysis": "事务保证一组操作原子性；commit 提交，rollback 回滚。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "事务保证一组操作原子性",
+        "commit 提交,rollback 回滚"
+      ],
+      "follow_up": [
+        "如果线上相关 SQL 很慢，你会如何排查？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_015",
+      "question_type": "short_answer",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "说明数据库连接池的价值。",
+      "answer": "",
+      "analysis": "复用连接、降低建连成本、提升吞吐。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "复用连接、降低建连成本、提升吞吐"
+      ],
+      "follow_up": [
+        "如果线上相关 SQL 很慢，你会如何排查？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_016",
+      "question_type": "short_answer",
+      "question_category": "缓存与消息队列",
+      "difficulty": "中级",
+      "stem": "为什么 Redis 常被用作缓存？使用缓存时要关注哪些问题？",
+      "answer": "",
+      "analysis": "Redis 读写快、支持过期；需关注一致性、穿透/击穿/雪崩、失效策略。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "Redis 读写快、支持过期",
+        "需关注一致性、穿透/击穿/雪崩、失效策略"
+      ],
+      "follow_up": [
+        "如果缓存或消息队列出现异常，你会怎样降级处理？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_017",
+      "question_type": "short_answer",
+      "question_category": "缓存与消息队列",
+      "difficulty": "中级",
+      "stem": "简述缓存穿透、缓存击穿、缓存雪崩的区别。",
+      "answer": "",
+      "analysis": "穿透是查不存在；击穿是热点失效；雪崩是大量缓存同时失效。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "穿透是查不存在",
+        "击穿是热点失效",
+        "雪崩是大量缓存同时失效"
+      ],
+      "follow_up": [
+        "如果缓存或消息队列出现异常，你会怎样降级处理？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_018",
+      "question_type": "short_answer",
+      "question_category": "缓存与消息队列",
+      "difficulty": "中级",
+      "stem": "什么是消息队列？它在后端系统中有哪些典型用途？",
+      "answer": "",
+      "analysis": "用于异步解耦、削峰填谷、顺序消费、重试补偿。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "用于异步解耦、削峰填谷、顺序消费、重试补偿"
+      ],
+      "follow_up": [
+        "如果缓存或消息队列出现异常，你会怎样降级处理？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_019",
+      "question_type": "short_answer",
+      "question_category": "缓存与消息队列",
+      "difficulty": "高级",
+      "stem": "简述 Celery 的基本工作机制，以及 broker 和 worker 的角色。",
+      "answer": "",
+      "analysis": "生产者投递到 broker，worker 拉取并执行任务，可配 beat 做定时。",
+      "knowledge_points": [
+        "缓存与消息队列",
+        "Python后端"
+      ],
+      "reference_points": [
+        "生产者投递到 broker,worker 拉取并执行任务,可配 beat 做定时"
+      ],
+      "follow_up": [
+        "如果缓存或消息队列出现异常，你会怎样降级处理？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_020",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "为什么耗时任务通常不应直接阻塞 Web 请求线程/协程？",
+      "answer": "",
+      "analysis": "会拉长请求耗时、占满 worker、影响吞吐和用户体验。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "会拉长请求耗时、占满 worker、影响吞吐和用户体验"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_021",
+      "question_type": "short_answer",
+      "question_category": "异步与并发",
+      "difficulty": "中级",
+      "stem": "请说明 asyncio 适合解决什么类型的问题，不适合解决什么问题。",
+      "answer": "",
+      "analysis": "适合高并发 I/O；不适合纯 CPU 密集计算。",
+      "knowledge_points": [
+        "异步与并发",
+        "Python后端"
+      ],
+      "reference_points": [
+        "适合高并发 I/O",
+        "不适合纯 CPU 密集计算"
+      ],
+      "follow_up": [
+        "在真实项目里你会如何判断该用异步还是多进程？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_022",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "什么是事件循环？为什么 time.sleep() 不适合直接放在异步接口中？",
+      "answer": "",
+      "analysis": "事件循环调度协程；time.sleep 会阻塞线程和循环。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "事件循环调度协程",
+        "time.sleep 会阻塞线程和循环"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_023",
+      "question_type": "short_answer",
+      "question_category": "异步与并发",
+      "difficulty": "中级",
+      "stem": "说明 Python GIL 对多线程性能的影响。",
+      "answer": "",
+      "analysis": "GIL 限制同一进程内 Python 字节码并行执行，对 CPU 多线程不友好。",
+      "knowledge_points": [
+        "异步与并发",
+        "Python后端"
+      ],
+      "reference_points": [
+        "GIL 限制同一进程内 Python 字节码并行执行,对 CPU 多线程不友好"
+      ],
+      "follow_up": [
+        "在真实项目里你会如何判断该用异步还是多进程？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_024",
+      "question_type": "short_answer",
+      "question_category": "异步与并发",
+      "difficulty": "中级",
+      "stem": "CPU 密集型与 I/O 密集型任务在优化策略上有什么不同？",
+      "answer": "",
+      "analysis": "CPU 密集偏多进程/原生扩展；I/O 密集偏异步或多线程。",
+      "knowledge_points": [
+        "异步与并发",
+        "Python后端"
+      ],
+      "reference_points": [
+        "CPU 密集偏多进程/原生扩展",
+        "I/O 密集偏异步或多线程"
+      ],
+      "follow_up": [
+        "在真实项目里你会如何判断该用异步还是多进程？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_025",
+      "question_type": "short_answer",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "什么是 ORM？使用 ORM 的收益与潜在代价分别是什么？",
+      "answer": "",
+      "analysis": "ORM 提升开发效率和可维护性；代价是抽象开销、复杂 SQL 优化难度。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "ORM 提升开发效率和可维护性",
+        "代价是抽象开销、复杂 SQL 优化难度"
+      ],
+      "follow_up": [
+        "如果线上相关 SQL 很慢，你会如何排查？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_026",
+      "question_type": "short_answer",
+      "question_category": "Django",
+      "difficulty": "高级",
+      "stem": "请说明 Django ORM 中 select_related 与 prefetch_related 的区别。",
+      "answer": "",
+      "analysis": "select_related 适合外键联表；prefetch_related 适合多对多/反向，多次查询后组装。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "select_related 适合外键联表",
+        "prefetch_related 适合多对多/反向,多次查询后组装"
+      ],
+      "follow_up": [
+        "如果放到 Django 项目里，你会如何组织模型和视图？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_027",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "为什么接口日志中建议引入 request_id 或 trace_id？",
+      "answer": "",
+      "analysis": "便于跨服务追踪一次请求，快速定位问题。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "便于跨服务追踪一次请求,快速定位问题"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_028",
+      "question_type": "short_answer",
+      "question_category": "安全",
+      "difficulty": "中级",
+      "stem": "后端日志中哪些信息适合记录，哪些敏感信息不应记录？",
+      "answer": "",
+      "analysis": "适合记录路径、参数摘要、耗时、错误堆栈；不应记录密码、密钥、完整敏感信息。",
+      "knowledge_points": [
+        "安全",
+        "Python后端"
+      ],
+      "reference_points": [
+        "适合记录路径、参数摘要、耗时、错误堆栈",
+        "不应记录密码、密钥、完整敏感信息"
+      ],
+      "follow_up": [
+        "你在真实项目中会如何把这类安全风险降到最低？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_029",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "什么是统一错误响应？为什么它有利于前后端协作和监控？",
+      "answer": "",
+      "analysis": "统一 code/message/data 或类似结构；利于前端解析、监控聚合、错误治理。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "统一 code/message/data 或类似结构",
+        "利于前端解析、监控聚合、错误治理"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_030",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "请说明接口分页设计的意义，以及常见分页方式。",
+      "answer": "",
+      "analysis": "分页控制响应体积，提升性能；常见有 page/size、offset/limit、cursor 分页。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "分页控制响应体积,提升性能",
+        "常见有 page/size、offset/limit、cursor 分页"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_031",
+      "question_type": "short_answer",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "为什么服务端不能完全信任客户端输入？",
+      "answer": "",
+      "analysis": "客户端可被篡改、伪造、重放；服务端必须独立校验。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "客户端可被篡改、伪造、重放",
+        "服务端必须独立校验"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_032",
+      "question_type": "short_answer",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "请简述参数校验、业务校验、权限校验三者的区别。",
+      "answer": "",
+      "analysis": "参数校验看格式，业务校验看规则，权限校验看能否执行。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "参数校验看格式,业务校验看规则,权限校验看能否执行"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_033",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "在文件上传接口中，后端通常需要做哪些校验？",
+      "answer": "",
+      "analysis": "大小、类型、内容校验、命名、存储路径、鉴权、病毒/脚本风险。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "大小、类型、内容校验、命名、存储路径、鉴权、病毒/脚本风险"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_034",
+      "question_type": "short_answer",
+      "question_category": "数据库",
+      "difficulty": "中级",
+      "stem": "为什么配置（如数据库地址、密钥）推荐使用环境变量管理？",
+      "answer": "",
+      "analysis": "便于多环境切换、降低泄露风险、符合部署最佳实践。",
+      "knowledge_points": [
+        "数据库",
+        "Python后端"
+      ],
+      "reference_points": [
+        "便于多环境切换、降低泄露风险、符合部署最佳实践"
+      ],
+      "follow_up": [
+        "如果线上相关 SQL 很慢，你会如何排查？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_035",
+      "question_type": "short_answer",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "什么是 12-Factor App？其中“配置与代码分离”为什么重要？",
+      "answer": "",
+      "analysis": "强调可移植、声明式、配置外部化；利于部署和运维。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "强调可移植、声明式、配置外部化",
+        "利于部署和运维"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_036",
+      "question_type": "short_answer",
+      "question_category": "部署与运维",
+      "difficulty": "中级",
+      "stem": "请说明 Docker 在 Python 后端部署中的主要价值。",
+      "answer": "",
+      "analysis": "统一环境、快速部署、可复现、隔离依赖。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "统一环境、快速部署、可复现、隔离依赖"
+      ],
+      "follow_up": [
+        "如果线上部署后出现异常，你会如何回滚和定位问题？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_037",
+      "question_type": "short_answer",
+      "question_category": "部署与运维",
+      "difficulty": "中级",
+      "stem": "简述 Dockerfile 与 Docker Compose 的差异。",
+      "answer": "",
+      "analysis": "Dockerfile 定义镜像；Compose 编排多服务。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "Dockerfile 定义镜像",
+        "Compose 编排多服务"
+      ],
+      "follow_up": [
+        "如果线上部署后出现异常，你会如何回滚和定位问题？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_038",
+      "question_type": "short_answer",
+      "question_category": "部署与运维",
+      "difficulty": "中级",
+      "stem": "为什么线上部署中常将 Nginx 放在 Python 应用服务前面？",
+      "answer": "",
+      "analysis": "反向代理、负载均衡、TLS 终止、静态文件服务。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "反向代理、负载均衡、TLS 终止、静态文件服务"
+      ],
+      "follow_up": [
+        "如果线上部署后出现异常，你会如何回滚和定位问题？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_039",
+      "question_type": "short_answer",
+      "question_category": "FastAPI",
+      "difficulty": "中级",
+      "stem": "Gunicorn 与 Uvicorn 分别更适合什么应用？",
+      "answer": "",
+      "analysis": "Gunicorn 偏 WSGI，同步框架常用；Uvicorn 偏 ASGI，异步框架常用。",
+      "knowledge_points": [
+        "FastAPI",
+        "Python后端"
+      ],
+      "reference_points": [
+        "Gunicorn 偏 WSGI,同步框架常用",
+        "Uvicorn 偏 ASGI,异步框架常用"
+      ],
+      "follow_up": [
+        "如果让你用 FastAPI 落地这个能力，你会怎样设计接口？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_040",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "什么是健康检查接口？它在部署和监控中有什么作用？",
+      "answer": "",
+      "analysis": "供负载均衡、容器平台和监控系统判断服务状态。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "供负载均衡、容器平台和监控系统判断服务状态"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_041",
+      "question_type": "short_answer",
+      "question_category": "部署与运维",
+      "difficulty": "中级",
+      "stem": "什么是灰度发布？为什么它能降低上线风险？",
+      "answer": "",
+      "analysis": "先小流量验证，逐步扩大范围，降低全量故障风险。",
+      "knowledge_points": [
+        "部署与运维",
+        "Python后端"
+      ],
+      "reference_points": [
+        "先小流量验证,逐步扩大范围,降低全量故障风险"
+      ],
+      "follow_up": [
+        "如果线上部署后出现异常，你会如何回滚和定位问题？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_042",
+      "question_type": "short_answer",
+      "question_category": "测试",
+      "difficulty": "中级",
+      "stem": "请说明自动化测试在后端项目中的作用。",
+      "answer": "",
+      "analysis": "保障重构、回归、交付质量，提高变更信心。",
+      "knowledge_points": [
+        "测试",
+        "Python后端"
+      ],
+      "reference_points": [
+        "保障重构、回归、交付质量,提高变更信心"
+      ],
+      "follow_up": [
+        "你会如何为这个场景设计测试用例？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_043",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "单元测试、集成测试、接口测试的侧重点有什么不同？",
+      "answer": "",
+      "analysis": "单元测最小模块；集成测模块协作；接口测对外契约。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "单元测最小模块",
+        "集成测模块协作",
+        "接口测对外契约"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_044",
+      "question_type": "short_answer",
+      "question_category": "Web基础",
+      "difficulty": "中级",
+      "stem": "为什么边界值测试对后端接口质量很重要？",
+      "answer": "",
+      "analysis": "边界最易出错，能发现长度、空值、极值和越界问题。",
+      "knowledge_points": [
+        "Web基础",
+        "Python后端"
+      ],
+      "reference_points": [
+        "边界最易出错,能发现长度、空值、极值和越界问题"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_045",
+      "question_type": "short_answer",
+      "question_category": "FastAPI",
+      "difficulty": "中级",
+      "stem": "什么是依赖注入？FastAPI 中如何体现这一思想？",
+      "answer": "",
+      "analysis": "把依赖显式声明并交给框架注入；FastAPI 用 Depends。",
+      "knowledge_points": [
+        "FastAPI",
+        "Python后端"
+      ],
+      "reference_points": [
+        "把依赖显式声明并交给框架注入",
+        "FastAPI 用 Depends"
+      ],
+      "follow_up": [
+        "如果让你用 FastAPI 落地这个能力，你会怎样设计接口？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_046",
+      "question_type": "short_answer",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "什么是中间件？请举例说明其典型用途。",
+      "answer": "",
+      "analysis": "中间件包裹请求/响应；常见于日志、鉴权、CORS、异常处理。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "中间件包裹请求/响应",
+        "常见于日志、鉴权、CORS、异常处理"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_047",
+      "question_type": "short_answer",
+      "question_category": "安全",
+      "difficulty": "中级",
+      "stem": "为什么统一认证、限流、日志等能力常适合做成网关或中间件能力？",
+      "answer": "",
+      "analysis": "这些能力是横切关注点，统一收敛可减少重复与不一致。",
+      "knowledge_points": [
+        "安全",
+        "Python后端"
+      ],
+      "reference_points": [
+        "这些能力是横切关注点,统一收敛可减少重复与不一致"
+      ],
+      "follow_up": [
+        "你在真实项目中会如何把这类安全风险降到最低？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_048",
+      "question_type": "short_answer",
+      "question_category": "Flask",
+      "difficulty": "中级",
+      "stem": "请说明 Blueprint 在 Flask 项目中的作用。",
+      "answer": "",
+      "analysis": "按模块拆分路由、视图和初始化逻辑，提升可维护性。",
+      "knowledge_points": [
+        "Flask",
+        "Python后端"
+      ],
+      "reference_points": [
+        "按模块拆分路由、视图和初始化逻辑,提升可维护性"
+      ],
+      "follow_up": [
+        "如果放到 Flask 项目里，你会如何做模块拆分？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_049",
+      "question_type": "short_answer",
+      "question_category": "Django",
+      "difficulty": "中级",
+      "stem": "为什么大型 Django 项目通常要做应用拆分和模块化设计？",
+      "answer": "",
+      "analysis": "按领域拆分 app，利于协作、复用、测试和边界管理。",
+      "knowledge_points": [
+        "Django",
+        "Python后端"
+      ],
+      "reference_points": [
+        "按领域拆分 app,利于协作、复用、测试和边界管理"
+      ],
+      "follow_up": [
+        "如果放到 Django 项目里，你会如何组织模型和视图？"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    },
+    {
+      "id": "pb_short_050",
+      "question_type": "short_answer",
+      "question_category": "综合",
+      "difficulty": "中级",
+      "stem": "请谈谈你对“高并发系统中先保证正确性，再逐步优化性能”的理解。",
+      "answer": "",
+      "analysis": "先保证数据正确、接口稳定和安全，再用缓存、队列、并发等逐步优化。",
+      "knowledge_points": [
+        "综合",
+        "Python后端"
+      ],
+      "reference_points": [
+        "先保证数据正确、接口稳定和安全,再用缓存、队列、并发等逐步优化"
+      ],
+      "follow_up": [
+        "请结合一个真实项目场景继续展开说明。"
+      ],
+      "score_dimensions": [
+        "技术正确性",
+        "知识深度",
+        "逻辑表达",
+        "岗位匹配度"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{% extends "base.html" %}
+
+{% block title %}AI分析结果{% endblock %}
+
+{% block content %}
+<div class="analysis-hero">
+    <div class="analysis-hero-main">
+        <div class="analysis-badge">{{ report.ai_name }} · Demo Analysis</div>
+        <h1>{{ report.ai_name }} 面试分析报告</h1>
+        <p>{{ report.summary }}</p>
+
+        <div class="analysis-meta">
+            <span>岗位：{{ report.job }}</span>
+            <span>配置：{{ report.mode }}</span>
+            <span>题量：{{ report.total_questions }} 题</span>
+        </div>
+    </div>
+
+    <div class="analysis-score-card">
+        <div class="score-chip">{{ report.score_badge }}</div>
+        <div class="analysis-score-number">{{ report.score }}</div>
+        <div class="analysis-score-label">{{ report.score_label }}</div>
+        <div class="analysis-score-caption">综合演示分数</div>
+    </div>
+</div>
+
+<div class="analysis-overview-grid">
+    <div class="analysis-overview-card">
+        <div class="overview-title">已答题数</div>
+        <div class="overview-value">{{ report.question_overview.answered }}/{{ report.question_overview.total }}</div>
+        <p>本轮作答已完成全部题目采样。</p>
+    </div>
+    <div class="analysis-overview-card">
+        <div class="overview-title">客观题正确</div>
+        <div class="overview-value">{{ report.question_overview.objective_correct }}</div>
+        <p>选择题和判断题的正确作答数量。</p>
+    </div>
+    <div class="analysis-overview-card">
+        <div class="overview-title">客观题失分</div>
+        <div class="overview-value">{{ report.question_overview.objective_wrong }}</div>
+        <p>仍建议针对薄弱概念开展专项复盘。</p>
+    </div>
+    <div class="analysis-overview-card">
+        <div class="overview-title">简答题完成</div>
+        <div class="overview-value">{{ report.question_overview.short_done }}</div>
+        <p>已进入开放题表达与结构化分析阶段。</p>
+    </div>
+</div>
+
+<div class="analysis-section">
+    <div class="section-heading">
+        <h2>多维能力评估</h2>
+        <p>以下维度为演示用静态分析结果，用于展示系统的 AI 报告能力。</p>
+    </div>
+
+    <div class="dimension-list">
+        {% for item in report.dimensions %}
+        <div class="dimension-card">
+            <div class="dimension-top">
+                <div class="dimension-name">{{ item.name }}</div>
+                <div class="dimension-score">{{ item.score }}</div>
+            </div>
+            <div class="dimension-bar">
+                <div class="dimension-bar-fill" style="width: {{ item.score }}%;"></div>
+            </div>
+            <p>{{ item.comment }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<div class="analysis-grid-2">
+    <div class="analysis-panel">
+        <h3>优势亮点</h3>
+        <ul class="analysis-list good">
+            {% for item in report.strengths %}
+            <li>{{ item }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="analysis-panel">
+        <h3>待提升项</h3>
+        <ul class="analysis-list warn">
+            {% for item in report.weaknesses %}
+            <li>{{ item }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+</div>
+
+<div class="analysis-section">
+    <div class="section-heading">
+        <h2>{{ report.ai_name }} 阶段分析</h2>
+        <p>模拟展示系统对答题过程进行分阶段解释的能力。</p>
+    </div>
+
+    <div class="analysis-stage-grid">
+        {% for stage in report.stages %}
+        <div class="analysis-stage-card">
+            <div class="stage-index">0{{ loop.index }}</div>
+            <h3>{{ stage.title }}</h3>
+            <p>{{ stage.text }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<div class="analysis-section">
+    <div class="section-heading">
+        <h2>改进建议</h2>
+        <p>以下内容可用于答辩时展示系统的“后续训练推荐”能力。</p>
+    </div>
+
+    <div class="analysis-suggestion-grid">
+        {% for item in report.suggestions %}
+        <div class="analysis-suggestion-card">
+            <div class="suggestion-icon">✦</div>
+            <p>{{ item }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<div class="analysis-section">
+    <div class="section-heading">
+        <h2>问答记录回放</h2>
+        <p>保留了本轮模拟面试的问答过程，方便后续复盘展示。</p>
+    </div>
+
+    <div class="card">
+        {% for item in report.chat_log %}
+        <div class="qa-item">
+            <div class="small">
+                {% if item.role == "assistant" %}AI 面试官{% else %}你的回答{% endif %}
+            </div>
+            <div>{{ item.content }}</div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<div class="actions">
+    <a class="btn" href="/config">再次训练</a>
+    <a class="btn btn-secondary" href="/history">查看历史记录</a>
+</div>
+{% endblock %}

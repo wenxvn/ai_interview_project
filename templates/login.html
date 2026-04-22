@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录 - 岗位化 AI 模拟面试与能力提升平台</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            min-height: 100vh;
+            background:
+                radial-gradient(circle at top left, rgba(59, 130, 246, 0.18), transparent 30%),
+                radial-gradient(circle at bottom right, rgba(37, 99, 235, 0.18), transparent 28%),
+                linear-gradient(135deg, #eff6ff 0%, #f8fafc 45%, #eef2ff 100%);
+            color: #1f2937;
+        }
+
+        .login-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 32px 20px;
+        }
+
+        .login-shell {
+            width: 100%;
+            max-width: 1100px;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 28px;
+            align-items: stretch;
+        }
+
+        .intro-panel {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(145deg, #2563eb, #1d4ed8);
+            color: white;
+            border-radius: 28px;
+            padding: 48px 40px;
+            box-shadow: 0 22px 60px rgba(37, 99, 235, 0.22);
+        }
+
+        .intro-panel::before {
+            content: "";
+            position: absolute;
+            top: -80px;
+            right: -80px;
+            width: 220px;
+            height: 220px;
+            background: rgba(255, 255, 255, 0.10);
+            border-radius: 50%;
+        }
+
+        .intro-panel::after {
+            content: "";
+            position: absolute;
+            bottom: -90px;
+            left: -60px;
+            width: 200px;
+            height: 200px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 50%;
+        }
+
+        .intro-tag {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.16);
+            font-size: 13px;
+            margin-bottom: 18px;
+        }
+
+        .intro-title {
+            margin: 0 0 16px;
+            font-size: 38px;
+            line-height: 1.25;
+            position: relative;
+            z-index: 1;
+        }
+
+        .intro-desc {
+            margin: 0 0 28px;
+            font-size: 16px;
+            line-height: 1.9;
+            color: rgba(255, 255, 255, 0.92);
+            position: relative;
+            z-index: 1;
+        }
+
+        .feature-list {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            gap: 14px;
+        }
+
+        .feature-item {
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 16px;
+            padding: 14px 16px;
+            backdrop-filter: blur(2px);
+        }
+
+        .feature-item strong {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 15px;
+        }
+
+        .feature-item span {
+            font-size: 14px;
+            line-height: 1.7;
+            color: rgba(255, 255, 255, 0.88);
+        }
+
+        .login-card {
+            background: rgba(255, 255, 255, 0.92);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            border-radius: 28px;
+            padding: 36px 32px;
+            box-shadow: 0 18px 55px rgba(15, 23, 42, 0.10);
+            backdrop-filter: blur(8px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .login-card h2 {
+            margin: 0 0 10px;
+            font-size: 30px;
+            color: #1e3a8a;
+        }
+
+        .login-card p {
+            margin: 0 0 24px;
+            color: #64748b;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        .error-text {
+            color: #b91c1c;
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            padding: 12px 14px;
+            border-radius: 12px;
+            margin-bottom: 18px;
+            font-size: 14px;
+        }
+
+        .field {
+            margin-bottom: 18px;
+        }
+
+        .field label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #334155;
+            font-size: 14px;
+        }
+
+        .field input {
+            width: 100%;
+            height: 48px;
+            padding: 0 14px;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            background: #ffffff;
+            font-size: 15px;
+            color: #1f2937;
+            outline: none;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+            display: block;
+        }
+
+        .field input:focus {
+            border-color: #2563eb;
+            box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+        }
+
+        .login-btn {
+            width: 100%;
+            height: 48px;
+            border: none;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #2563eb, #1d4ed8);
+            color: white;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.15s ease, box-shadow 0.2s ease;
+            box-shadow: 0 12px 24px rgba(37, 99, 235, 0.20);
+        }
+
+        .login-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 16px 28px rgba(37, 99, 235, 0.24);
+        }
+
+        .login-tip {
+            margin-top: 18px;
+            padding: 14px 16px;
+            border-radius: 14px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            color: #475569;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .login-tip strong {
+            color: #1e3a8a;
+        }
+
+        @media (max-width: 900px) {
+            .login-shell {
+                grid-template-columns: 1fr;
+            }
+
+            .intro-panel {
+                padding: 36px 28px;
+            }
+
+            .login-card {
+                padding: 30px 24px;
+            }
+
+            .intro-title {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="login-page">
+        <div class="login-shell">
+            <section class="intro-panel">
+                <div class="intro-tag">智能面试训练平台</div>
+                <h1 class="intro-title">岗位化 AI 模拟面试与能力提升平台</h1>
+                <p class="intro-desc">
+                    面向 Python 后端开发与测试开发岗位，提供模拟问答、动态追问、
+                    面试报告生成与历史记录分析，帮助用户完成从练习到提升的完整闭环。
+                </p>
+
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <strong>岗位化题库</strong>
+                        <span>围绕目标岗位设置问题内容，更贴近真实校招与实习面试场景。</span>
+                    </div>
+                    <div class="feature-item">
+                        <strong>多轮模拟问答</strong>
+                        <span>根据用户回答触发追问，增强训练的临场感与针对性。</span>
+                    </div>
+                    <div class="feature-item">
+                        <strong>报告与成长分析</strong>
+                        <span>自动生成面试结果、改进建议与历史记录，形成持续提升路径。</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="login-card">
+                <h2>欢迎登录</h2>
+                <p>请输入用户名和密码，进入平台开始模拟面试训练。</p>
+
+                {% if error %}
+                <div class="error-text">{{ error }}</div>
+                {% endif %}
+
+                <form method="post" action="/login">
+                    <div class="field">
+                        <label for="username">用户名</label>
+                        <input id="username" type="text" name="username" placeholder="请输入用户名" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="password">密码</label>
+                        <input id="password" type="password" name="password" placeholder="请输入密码" required>
+                    </div>
+
+                    <button class="login-btn" type="submit">登录</button>
+                </form>
+
+                <div class="login-tip">
+                    <strong>当前为本地演示登录模式：</strong>
+                    请输入你配置的测试账号后进入系统。
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+
+</html>

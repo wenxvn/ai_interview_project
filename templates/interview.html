@@ -1,0 +1,174 @@
+{% extends "base.html" %}
+
+{% block title %}模拟面试{% endblock %}
+
+{% block content %}
+<div class="interview-shell" data-start-ts="{{ state.started_at or 0 }}">
+    <section class="interview-main card interview-main-card">
+        <div class="interview-header">
+            <div>
+                <div class="tag tag-strong">{{ job_label }}</div>
+                <h1>模拟答题进行中</h1>
+                <p class="muted intro-text">根据你在配置页选择的题型数量，系统已为你抽取本轮题目。请按当前题目作答。</p>
+            </div>
+            <div class="interview-meta-pill">
+                <span>回答方式：{{ state.answer_type }}</span>
+                <span>当前进度：{{ progress }}</span>
+            </div>
+        </div>
+
+        <div class="question-stage">
+            <div class="question-stage-head">
+                <div>
+                    <div class="question-kicker">第 {{ state.current_index + 1 }} 题</div>
+                    <h2>{{ current_q.category or "岗位综合题" }}</h2>
+                </div>
+                <div class="question-badges">
+                    <span class="type-badge">{{ '选择题' if current_q.type == 'choice' else ('判断题' if current_q.type == 'judge' else '简答题') }}</span>
+                    {% if current_q.difficulty %}
+                    <span class="sub-badge">{{ current_q.difficulty }}</span>
+                    {% endif %}
+                    {% if state.awaiting_follow_up %}
+                    <span class="sub-badge sub-badge-warn">追问补充</span>
+                    {% endif %}
+                </div>
+            </div>
+
+            <div class="question-panel">
+                <div class="question-content">
+                    {{ state.current_prompt_text or current_q.question }}
+                </div>
+            </div>
+
+            <form method="post" action="/answer" class="answer-form" id="answerForm">
+                {% if current_q.type == "choice" %}
+                <div class="option-list">
+                    {% for option in current_q.options %}
+                    <label class="option-card">
+                        <input type="radio" name="answer" value="{{ option.key }}" required>
+                        <span class="option-key">{{ option.key }}</span>
+                        <span class="option-text">{{ option.text }}</span>
+                    </label>
+                    {% endfor %}
+                </div>
+
+                {% elif current_q.type == "judge" %}
+                <div class="judge-list">
+                    <label class="judge-card">
+                        <input type="radio" name="answer" value="true" required>
+                        <span class="judge-title">正确</span>
+                        <span class="judge-desc">该说法成立</span>
+                    </label>
+                    <label class="judge-card">
+                        <input type="radio" name="answer" value="false" required>
+                        <span class="judge-title">错误</span>
+                        <span class="judge-desc">该说法不成立</span>
+                    </label>
+                </div>
+
+                {% else %}
+                <div class="field field-large">
+                    <label>请输入你的回答</label>
+                    <textarea name="answer" rows="11" placeholder="建议从定义、原理、使用场景、优缺点等角度组织答案。" required></textarea>
+                    <div class="field-hint">提示：回答过短时，系统可能会进行一次追问补充。</div>
+                </div>
+                {% endif %}
+
+                <div class="actions actions-wide">
+                    <button class="btn btn-large" type="submit" id="submitBtn">提交回答</button>
+                    <a class="btn btn-secondary" href="/finish">结束面试</a>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <aside class="interview-side card status-card">
+        <div class="status-top">
+            <h3>答题记录</h3>
+            <p class="muted">实时查看当前答题进度与各题作答状态。</p>
+        </div>
+
+        <div class="status-metrics">
+            <div class="metric-box">
+                <div class="metric-label">已用时间</div>
+                <div class="metric-value" id="elapsedTime">00:00</div>
+            </div>
+            <div class="metric-box">
+                <div class="metric-label">已答题数</div>
+                <div class="metric-value">{{ state.answered_count }} / {{ total_questions }}</div>
+            </div>
+        </div>
+
+        <div class="legend-row">
+            <span class="legend-item"><i class="legend-dot pending"></i>未作答</span>
+            <span class="legend-item"><i class="legend-dot correct"></i>客观题正确</span>
+            <span class="legend-item"><i class="legend-dot wrong"></i>客观题错误</span>
+            <span class="legend-item"><i class="legend-dot answered"></i>简答已答</span>
+        </div>
+
+        <div class="question-grid-status">
+            {% for record in question_records_view %}
+            <div class="question-status-block {{ record.status }} {% if loop.index0 == state.current_index %}active{% endif %}">
+                <div class="status-number">{{ record.number }}</div>
+                <div class="status-type">
+                    {% if record.type == "choice" %}选{% elif record.type == "judge" %}判{% else %}答{% endif %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </aside>
+</div>
+
+<script>
+(function () {
+    const shell = document.querySelector('.interview-shell');
+    const target = document.getElementById('elapsedTime');
+    const form = document.getElementById('answerForm');
+    const submitBtn = document.getElementById('submitBtn');
+
+    function formatSeconds(total) {
+        const sec = Math.max(0, total);
+        const hours = Math.floor(sec / 3600);
+        const minutes = Math.floor((sec % 3600) / 60);
+        const seconds = sec % 60;
+        if (hours > 0) {
+            return String(hours).padStart(2, '0') + ':' + String(minutes).padStart(2, '0') + ':' + String(seconds).padStart(2, '0');
+        }
+        return String(minutes).padStart(2, '0') + ':' + String(seconds).padStart(2, '0');
+    }
+
+    if (shell && target) {
+        const startTs = parseInt(shell.dataset.startTs || '0', 10);
+        const tick = function () {
+            if (!startTs) {
+                target.textContent = '00:00';
+                return;
+            }
+            const now = Math.floor(Date.now() / 1000);
+            target.textContent = formatSeconds(now - startTs);
+        };
+        tick();
+        window.setInterval(tick, 1000);
+    }
+
+    const choiceInputs = Array.from(document.querySelectorAll('.option-card input, .judge-card input'));
+    function syncChoiceState() {
+        document.querySelectorAll('.option-card, .judge-card').forEach(card => card.classList.remove('selected'));
+        choiceInputs.forEach(input => {
+            if (input.checked) {
+                input.closest('.option-card, .judge-card').classList.add('selected');
+            }
+        });
+    }
+    choiceInputs.forEach(input => input.addEventListener('change', syncChoiceState));
+    syncChoiceState();
+
+    if (form && submitBtn) {
+        form.addEventListener('submit', function () {
+            submitBtn.disabled = true;
+            submitBtn.textContent = '提交中...';
+        });
+    }
+})();
+</script>
+{% endblock %}

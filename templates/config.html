@@ -1,0 +1,187 @@
+{% extends "base.html" %}
+
+{% block title %}面试配置{% endblock %}
+
+{% block content %}
+<div class="config-hero card">
+    <div class="config-hero-text">
+        <span class="hero-tag">面试配置</span>
+        <h2>定制你的模拟面试题单</h2>
+        <p class="muted">
+            现在可以直接按题型配置题目数量。系统会根据你选择的岗位，从对应题库中随机抽取选择题、判断题和简答题，生成本轮面试内容。
+        </p>
+    </div>
+    <div class="config-hero-side">
+        <div class="summary-box">
+            <div class="summary-label">当前支持岗位</div>
+            <div class="summary-value">{{ job_labels|length }} 个</div>
+        </div>
+        <div class="summary-box">
+            <div class="summary-label">作答方式</div>
+            <div class="summary-value">{{ state.answer_type }}</div>
+        </div>
+    </div>
+</div>
+
+<div class="config-layout">
+    <div class="card config-main-card">
+        <div class="card-header">
+            <div>
+                <h3>面试参数设置</h3>
+                <p class="muted">请先选择岗位，再填写三类题目的数量。三类总数必须大于 0。</p>
+            </div>
+            <span class="small-badge">按题型抽题</span>
+        </div>
+
+        {% if error %}
+        <div class="alert-error">{{ error }}</div>
+        {% endif %}
+
+        <form method="post" action="/config" id="config-form">
+            <div class="field">
+                <label>目标岗位</label>
+                <select name="job" id="job-select">
+                    {% for job_id, job_name in job_labels.items() %}
+                    <option value="{{ job_id }}" {% if state.current_job==job_id %}selected{% endif %}>{{ job_name }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="field">
+                <label>回答方式</label>
+                <select name="answer_type">
+                    <option {% if state.answer_type=="文本作答" %}selected{% endif %}>文本作答</option>
+                    <option {% if state.answer_type=="语音作答" %}selected{% endif %}>语音作答</option>
+                </select>
+            </div>
+
+            <div class="question-config-grid">
+                <div class="question-type-card">
+                    <div class="question-type-header">
+                        <h4>选择题</h4>
+                        <span class="type-tag">单选</span>
+                    </div>
+                    <p class="muted" id="choice-hint">当前题库可用 0 道</p>
+                    <div class="field compact-field">
+                        <label>题目数量</label>
+                        <input type="number" name="choice_count" min="0" step="1" value="{{ state.question_counts.choice if state.question_counts else 0 }}" id="choice-count">
+                    </div>
+                </div>
+
+                <div class="question-type-card">
+                    <div class="question-type-header">
+                        <h4>判断题</h4>
+                        <span class="type-tag">对 / 错</span>
+                    </div>
+                    <p class="muted" id="judge-hint">当前题库可用 0 道</p>
+                    <div class="field compact-field">
+                        <label>题目数量</label>
+                        <input type="number" name="judge_count" min="0" step="1" value="{{ state.question_counts.judge if state.question_counts else 0 }}" id="judge-count">
+                    </div>
+                </div>
+
+                <div class="question-type-card">
+                    <div class="question-type-header">
+                        <h4>简答题</h4>
+                        <span class="type-tag">主观题</span>
+                    </div>
+                    <p class="muted" id="short-answer-hint">当前题库可用 0 道</p>
+                    <div class="field compact-field">
+                        <label>题目数量</label>
+                        <input type="number" name="short_answer_count" min="0" step="1" value="{{ state.question_counts.short_answer if state.question_counts else 0 }}" id="short-answer-count">
+                    </div>
+                </div>
+            </div>
+
+            <div class="config-total-row">
+                <div>
+                    <div class="summary-label">本轮计划题量</div>
+                    <div class="summary-value" id="total-count-display">0 题</div>
+                </div>
+                <div class="muted">提示：简答题过多时，单轮耗时会明显增加。</div>
+            </div>
+
+            <div class="actions">
+                <button class="btn" type="submit">保存并开始</button>
+                <a class="btn btn-secondary" href="/">返回首页</a>
+            </div>
+        </form>
+    </div>
+
+    <div class="card config-side-card">
+        <h3>配置说明</h3>
+        <div class="steps">
+            <div class="step-item">
+                <div class="step-index">1</div>
+                <div>
+                    <strong>先选岗位</strong>
+                    <p>不同岗位会加载不同题库，并实时显示三类题型的可选数量。</p>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-index">2</div>
+                <div>
+                    <strong>再配题量</strong>
+                    <p>三类题目都可以填 0，但总数必须大于 0，且不能超过题库实际数量。</p>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-index">3</div>
+                <div>
+                    <strong>开始模拟</strong>
+                    <p>系统会随机抽题并按顺序开始面试，简答题仍会保留追问机制。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const bankCounts = {{ bank_counts | tojson }};
+
+    const jobSelect = document.getElementById("job-select");
+    const choiceHint = document.getElementById("choice-hint");
+    const judgeHint = document.getElementById("judge-hint");
+    const shortAnswerHint = document.getElementById("short-answer-hint");
+
+    const choiceInput = document.getElementById("choice-count");
+    const judgeInput = document.getElementById("judge-count");
+    const shortAnswerInput = document.getElementById("short-answer-count");
+    const totalCountDisplay = document.getElementById("total-count-display");
+
+    function safeNumber(value) {
+        const parsed = parseInt(value || "0", 10);
+        return Number.isNaN(parsed) ? 0 : parsed;
+    }
+
+    function updateCountsHint() {
+        const selectedJob = jobSelect.value;
+        const counts = bankCounts[selectedJob] || {choice: 0, judge: 0, short_answer: 0};
+
+        choiceHint.textContent = `当前题库可用 ${counts.choice} 道`;
+        judgeHint.textContent = `当前题库可用 ${counts.judge} 道`;
+        shortAnswerHint.textContent = `当前题库可用 ${counts.short_answer} 道`;
+
+        choiceInput.max = counts.choice;
+        judgeInput.max = counts.judge;
+        shortAnswerInput.max = counts.short_answer;
+    }
+
+    function updateTotalCount() {
+        const total = safeNumber(choiceInput.value) + safeNumber(judgeInput.value) + safeNumber(shortAnswerInput.value);
+        totalCountDisplay.textContent = `${total} 题`;
+    }
+
+    jobSelect.addEventListener("change", () => {
+        updateCountsHint();
+        updateTotalCount();
+    });
+
+    [choiceInput, judgeInput, shortAnswerInput].forEach((input) => {
+        input.addEventListener("input", updateTotalCount);
+    });
+
+    updateCountsHint();
+    updateTotalCount();
+</script>
+{% endblock %}

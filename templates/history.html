@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}历史记录{% endblock %}
+
+{% block content %}
+<h2 class="section-title">历史记录</h2>
+
+{% if not history %}
+<div class="card">
+    <p class="muted">暂无训练记录，先开始一次模拟面试吧。</p>
+    <div class="actions">
+        <a class="btn" href="/config">去开始面试</a>
+    </div>
+</div>
+{% else %}
+<div class="grid">
+    {% for item in history %}
+    <div class="card">
+        <h3>{{ item.job }}</h3>
+        <p><strong>难度：</strong>{{ item.difficulty }}</p>
+        <p><strong>模式：</strong>{{ item.mode }}</p>
+        <p><strong>得分：</strong>{{ item.score }}</p>
+    </div>
+    {% endfor %}
+</div>
+{% endif %}
+{% endblock %}

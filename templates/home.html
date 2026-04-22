@@ -1,0 +1,143 @@
+{% extends "base.html" %}
+
+{% block title %}首页{% endblock %}
+
+{% block content %}
+<section class="hero hero-upgraded">
+    <div class="hero-content">
+        <div class="hero-tag">智能面试训练平台</div>
+        <h1>岗位化 AI 模拟面试与能力提升平台</h1>
+        <p>
+            面向 Python 后端开发与测试开发岗位，支持岗位选择、模拟问答、动态追问、
+            报告生成与历史记录分析，帮助用户完成从练习到提升的完整闭环。
+        </p>
+
+        <div class="actions">
+            <a class="btn" href="/config">立即开始</a>
+            <a class="btn btn-secondary" href="/history">查看历史记录</a>
+        </div>
+
+        <div class="hero-stats">
+            <div class="stat-card">
+                <div class="stat-label">累计训练次数</div>
+                <div class="stat-value">{{ history_count }}</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">支持岗位</div>
+                <div class="stat-value">2</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<h2 class="section-title">核心能力</h2>
+<div class="feature-grid-fixed">
+    <div class="card feature-card">
+        <span class="tag">岗位化</span>
+        <h3>独立岗位题库</h3>
+        <p class="muted">当前支持 Python 后端开发与测试开发两个岗位，问题内容更贴近真实面试。</p>
+    </div>
+
+    <div class="card feature-card">
+        <span class="tag">交互式</span>
+        <h3>模拟问答</h3>
+        <p class="muted">支持网页端问答，后续可扩展语音作答与更多面试交互方式。</p>
+    </div>
+
+    <div class="card feature-card">
+        <span class="tag">评估</span>
+        <h3>报告生成</h3>
+        <p class="muted">自动输出得分、优点、不足与改进建议，帮助用户快速复盘本次训练。</p>
+    </div>
+
+    <div class="card feature-card">
+        <span class="tag">成长</span>
+        <h3>历史记录</h3>
+        <p class="muted">保存历次面试结果，为成长分析、专项训练与后续优化提供依据。</p>
+    </div>
+</div>
+
+<div class="grid grid-2 section-block">
+    <section class="card info-card">
+        <div class="card-header">
+            <h3>支持岗位</h3>
+            <span class="small-badge">当前版本</span>
+        </div>
+
+        <div class="job-list">
+            <div class="job-item">
+                <h4>Python 后端开发</h4>
+                <p>重点覆盖 Python 基础、FastAPI、数据库、接口设计、项目经验等内容。</p>
+            </div>
+            <div class="job-item">
+                <h4>测试开发</h4>
+                <p>重点覆盖测试基础、测试用例设计、接口测试、自动化测试与脚本能力。</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="card info-card">
+        <div class="card-header">
+            <h3>使用流程</h3>
+            <span class="small-badge">快速上手</span>
+        </div>
+
+        <div class="steps">
+            <div class="step-item">
+                <div class="step-index">1</div>
+                <div>
+                    <strong>选择岗位与难度</strong>
+                    <p>根据目标岗位选择训练方向和模拟强度。</p>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-index">2</div>
+                <div>
+                    <strong>进行模拟问答</strong>
+                    <p>围绕岗位问题回答，系统会根据内容触发追问。</p>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-index">3</div>
+                <div>
+                    <strong>查看报告并复盘</strong>
+                    <p>获取本次训练结果、改进建议和后续提升方向。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+{% if latest_report %}
+<section class="card latest-report-card section-block">
+    <div class="card-header">
+        <h3>最近一次训练摘要</h3>
+        <span class="small-badge">最新记录</span>
+    </div>
+
+    <div class="latest-report-grid">
+        <div class="summary-box">
+            <div class="summary-label">岗位</div>
+            <div class="summary-value">{{ latest_report.job }}</div>
+        </div>
+        <div class="summary-box">
+            <div class="summary-label">难度</div>
+            <div class="summary-value">{{ latest_report.difficulty }}</div>
+        </div>
+        <div class="summary-box">
+            <div class="summary-label">模式</div>
+            <div class="summary-value">{{ latest_report.mode }}</div>
+        </div>
+        <div class="summary-box">
+            <div class="summary-label">得分</div>
+            <div class="summary-value score-highlight">{{ latest_report.score }}</div>
+        </div>
+    </div>
+
+    <div class="actions">
+        <a class="btn" href="/config">再次训练</a>
+        <a class="btn btn-secondary" href="/history">查看历史记录</a>
+    </div>
+</section>
+{% endif %}
+{% endblock %}
